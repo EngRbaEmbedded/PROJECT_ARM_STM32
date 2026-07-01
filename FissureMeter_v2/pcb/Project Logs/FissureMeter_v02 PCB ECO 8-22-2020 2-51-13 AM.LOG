@@ -1,0 +1,70 @@
+Removed Pin From Net: NetName=VIN Pin=C41-2
+Removed Pin From Net: NetName=5V_VIN Pin=C42-2
+Added Component: Designator=C5(C0805)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Capacitors/Yageo_Multilayer_capacitor_X5R_series_100pF_to_100uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1274"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00014"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CC0805KRX5R8BB106"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "C0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part_Type"; Value = "Capacitor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10uF"; VariantName = "[No Variations]"
+Added Component: Designator=C6(C0805)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Capacitors/Yageo_Multilayer_capacitor_X5R_series_100pF_to_100uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1274"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00014"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CC0805KRX5R8BB106"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "C0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part_Type"; Value = "Capacitor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10uF"; VariantName = "[No Variations]"
+Added Component: Designator=J(TE_1-1705949-1)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Digi-Key_Part_Number"; Value = "A104907-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digi-Key_Purchase_URL"; Value = "https://www.digikey.com.tr/product-detail/en/te-connectivity-amp-connectors/1-1705949-1/A104907-ND/2327439?utm_source=snapeda&utm_medium=aggregator&utm_campaign=symbol"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "EU_RoHS_Compliance"; Value = "Compliant"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "1-1705949-1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/1-1705949-1/TE%20Connectivity%20AMP%20Connectors/view-part/2360003/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "TE_purchase_URL"; Value = "https://www.te.com/usa-en/product-1-1705949-1.html?te_bu=Cor&te_type=disp&te_campaign=seda_glo_cor-seda-global-disp-prtnr-fy19-seda-model-bom-cta_sma-317_1&elqCampaignId=32493"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=U3(PCBComponent_1)
+Add component. Clean all parameters for all variants
+Added Component: Designator=U4(PCBComponent_1)
+Add component. Clean all parameters for all variants
+Added Component: Designator=U6(PCBComponent_1)
+Add component. Clean all parameters for all variants
+Added Pin To Net: NetName=GND Pin=C5-1
+Added Pin To Net: NetName=VIN Pin=C5-2
+Added Pin To Net: NetName=GND Pin=C6-1
+Added Pin To Net: NetName=5V_VIN Pin=C6-2
+Added Pin To Net: NetName=GND Pin=J-1
+Added Pin To Net: NetName=5V_VIN Pin=J-2
+Added Pin To Net: NetName=PB7 Pin=J-3
+Added Pin To Net: NetName=PA15 Pin=J-4
+Added Pin To Net: NetName=GND Pin=U6-1
+Added Pin To Net: NetName=5V_VIN Pin=U6-2
+Added Pin To Net: NetName=PB7 Pin=U6-3
+Added Pin To Net: NetName=PA15 Pin=U6-4
+Added Net: Name=NetC3_2
+Added Net: Name=NetLD1_1
+Change Class Name : Old Net Name=U_STM32_microcontroller_IOs New Net Name=FissureMeter_v02
+Added Member To Class: ClassName=FissureMeter_v02 Member=Component C5 
+Added Member To Class: ClassName=FissureMeter_v02 Member=Component C6 
+Added Member To Class: ClassName=FissureMeter_v02 Member=Component J 1-1705949-1
+Added Member To Class: ClassName=FissureMeter_v02 Member=Component U3 ESP01 / ESP8266
+Added Member To Class: ClassName=FissureMeter_v02 Member=Component U4 4.1V
+Added Member To Class: ClassName=FissureMeter_v02 Member=Component U6 I2C 128/64
+Change Room Name: Old Name=U_STM32_microcontroller_IOs New Name=FissureMeter_v02
+Change Room Scope: Old Scope=InComponentClass('U_STM32_microcontroller_IOs') New Scope=InComponentClass('FissureMeter_v02')

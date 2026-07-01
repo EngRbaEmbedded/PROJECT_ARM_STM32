@@ -1,0 +1,27 @@
+CAMtasticDXP Aperture List
+Serial Number:  0000-00-00000
+
+
+Format:  4.4
+Zero Suppression:  Trailing
+Type:  Absolute
+UNITS: Metric (mm)
+     
+DCODE:		TYPE:			DIMENSIONS				ROTATE:
+----------------------------------------------------------------------------------------
+9500		Round			0.3000
+9501		Round			0.4000
+9502		Round			0.7620
+9503		Round			0.8000
+9504		Round			0.8900
+9505		Round			0.9000
+9506		Round			0.9300
+9507		Round			1.0000
+9508		Round			1.0160
+9509		Round			1.1999
+9510		Round			1.4000
+9511		Round			1.6000
+9512		Round			3.0000
+9513		Round			3.2000
+9514		Round			3.2500
+9515		Round			1.0000

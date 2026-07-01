@@ -1,0 +1,8 @@
+Added Component: Designator=U6(PCBComponent_1)
+Add component. Clean all parameters for all variants
+Added Pin To Net: NetName=+1.5V Pin=R22-2
+Added Pin To Net: NetName=+1.5V Pin=R23-1
+Added Pin To Net: NetName=GND Pin=U6-1
+Added Pin To Net: NetName=4.1V Pin=U6-2
+Added Pin To Net: NetName=SDA Pin=U6-3
+Added Pin To Net: NetName=SCL Pin=U6-4

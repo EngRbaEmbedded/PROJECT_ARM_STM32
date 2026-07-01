@@ -1,0 +1,13 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [FissureMeter_v02.PrjPcb]
+   Generated File[FissureMeter_v02-RoundHoles.TXT]
+   Generated File[FissureMeter_v02-SlotHoles.TXT]
+   Generated File[FissureMeter_v02.LDP]
+   Generated File[FissureMeter_v02.DRR]
+
+
+Files Generated   : 4
+Documents Printed : 0
+
+Finished Output Generation At 10:24:02 PM On 10/22/2020

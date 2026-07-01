@@ -1,0 +1,131 @@
+Added Component: Designator=C41(C0805)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Capacitors/Yageo_Multilayer_capacitor_X5R_series_100pF_to_100uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1274"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00014"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CC0805KRX5R8BB106"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "C0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part_Type"; Value = "Capacitor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10uF"; VariantName = "[No Variations]"
+Added Component: Designator=C42(C0805)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Capacitors/Yageo_Multilayer_capacitor_X5R_series_100pF_to_100uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1274"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00014"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CC0805KRX5R8BB106"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "C0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part_Type"; Value = "Capacitor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10uF"; VariantName = "[No Variations]"
+Added Component: Designator=Q3(SOT23-BEC)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "ON Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "BCW72"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOT-23 Multicomp"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/BCW72/ON%20Semiconductor/view-part/569300/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=Q4(SOT23-BEC)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "ON Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "BCW72"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOT-23 Multicomp"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/BCW72/ON%20Semiconductor/view-part/569300/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=SW2(TE_3-1825910-1)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "EU_RoHS_Compliance"; Value = "Compliant"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "3-1825910-1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/3-1825910-1/TE%20Connectivity%20ALCOSWITCH%20Switches/view-part/452461/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "TE_purchase_URL"; Value = "https://www.te.com/usa-en/product-3-1825910-1.html?te_bu=Cor&te_type=disp&te_campaign=seda_glo_cor-seda-global-disp-prtnr-fy19-seda-model-bom-cta_sma-317_1&elqCampaignId=32493"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Net: Name=+1.5V
+Added Net: Name=+3V3
+Added Net: Name=3V3
+Added Net: Name=5V_USB_STLK
+Added Pin To Net: NetName=5V_VIN Pin=C42-2
+Added Net: Name=5V_VIN
+Added Net: Name=5V
+Added Net: Name=AGND
+Added Net: Name=ARD_A2
+Added Net: Name=AVDD
+Added Pin To Net: NetName=GND Pin=Q3-E
+Added Pin To Net: NetName=GND Pin=Q4-E
+Added Pin To Net: NetName=GND Pin=SW2-1
+Added Pin To Net: NetName=GND Pin=SW2-2
+Added Net: Name=GND
+Added Net: Name=NetC44_2
+Added Net: Name=NetLD4_1
+Added Pin To Net: NetName=NetQ3_B Pin=Q3-B
+Added Net: Name=NetQ3_B
+Added Pin To Net: NetName=NetQ4_B Pin=Q4-B
+Added Net: Name=NetQ4_B
+Added Net: Name=NetSB9_2
+Added Net: Name=NetSB10_2
+Added Net: Name=OSC_IN
+Added Net: Name=OSC_OUT
+Added Net: Name=PA0
+Added Net: Name=PA1
+Added Net: Name=PA2
+Added Net: Name=PA3
+Added Net: Name=PA4*
+Added Pin To Net: NetName=PA4 Pin=Q3-C
+Added Net: Name=PA4
+Added Net: Name=PA5*
+Added Pin To Net: NetName=PA5 Pin=Q4-C
+Added Net: Name=PA5
+Added Net: Name=PA6*
+Added Net: Name=PA6
+Added Net: Name=PA7*
+Added Net: Name=PA7
+Added Net: Name=PA8
+Added Net: Name=PA9
+Added Net: Name=PA10
+Added Net: Name=PA11
+Added Net: Name=PA12
+Added Net: Name=PA13
+Added Net: Name=PA14
+Added Net: Name=PA15
+Added Net: Name=PB0
+Added Net: Name=PB3
+Added Pin To Net: NetName=PB4 Pin=SW2-3
+Added Pin To Net: NetName=PB4 Pin=SW2-4
+Added Net: Name=PB4
+Added Net: Name=PB5
+Added Net: Name=PB6*
+Added Net: Name=PB6
+Added Net: Name=PB7
+Added Net: Name=PB8
+Added Net: Name=STLK_MCO
+Added Net: Name=T_NRST
+Added Net: Name=T_SWCLK
+Added Net: Name=T_SWDIO
+Added Net: Name=T_SWO
+Added Net: Name=T_VCP_RX
+Added Net: Name=T_VCP_TX
+Added Net: Name=VDD
+Added Pin To Net: NetName=VIN Pin=C41-2
+Added Net: Name=VIN
+Added Class: Name=U_Power
+Added Class: Name=U_STM32_microcontroller_IOs
+Added Class: Name=PA[0..15]
+Added Class: Name=PB[0..8]
+Added Class: Name=PF[0..1]
+Added Room: Name=U_Power
+Added Room: Name=U_STM32_microcontroller_IOs

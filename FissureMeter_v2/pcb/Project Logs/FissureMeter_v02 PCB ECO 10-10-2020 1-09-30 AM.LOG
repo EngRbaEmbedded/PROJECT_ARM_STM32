@@ -1,0 +1,5 @@
+Added Pin To Net: NetName=GND Pin=BATT 4.2V-2-
+Added Pin To Net: NetName=GND Pin=SOURCE IN-2
+Added Pin To Net: NetName=GND Pin=J1-2
+Added Pin To Net: NetName=GND Pin=J1-3
+Added Pin To Net: NetName=GND Pin=U7-1

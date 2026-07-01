@@ -1,0 +1,19 @@
+Removed Pin From Net: NetName=NetJ5_1 Pin=J5-1
+Removed Pin From Net: NetName=NetJ5_2 Pin=J5-2
+Removed Pin From Net: NetName=NetJ5_3 Pin=J5-3
+Removed Pin From Net: NetName=VDD Pin=R11-1
+Removed Pin From Net: NetName=VDD Pin=R12-1
+Removed Pin From Net: NetName=VDD Pin=R13-1
+Change Component Comment : Designator=J5 Old Comment=Extra sensors New Comment=Extra sensors 5V signal
+Change Net Name : Old Net Name=NetJ5_1 New Net Name=NetR11_2
+Change Net Name : Old Net Name=NetJ5_2 New Net Name=NetR13_2
+Change Net Name : Old Net Name=NetJ5_3 New Net Name=NetR12_2
+Added Pin To Net: NetName=NetJ5_1 Pin=J5-1
+Added Pin To Net: NetName=NetJ5_1 Pin=R11-1
+Added Net: Name=NetJ5_1
+Added Pin To Net: NetName=NetJ5_2 Pin=J5-2
+Added Pin To Net: NetName=NetJ5_2 Pin=R13-1
+Added Net: Name=NetJ5_2
+Added Pin To Net: NetName=NetJ5_3 Pin=J5-3
+Added Pin To Net: NetName=NetJ5_3 Pin=R12-1
+Added Net: Name=NetJ5_3

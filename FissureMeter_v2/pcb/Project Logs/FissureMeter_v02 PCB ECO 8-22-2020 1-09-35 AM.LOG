@@ -1,0 +1,798 @@
+Removed Pin From Net: NetName=GND Pin=B1-2
+Removed Pin From Net: NetName=GND Pin=C1-1
+Removed Pin From Net: NetName=GND Pin=C2-1
+Removed Pin From Net: NetName=GND Pin=C3-1
+Removed Pin From Net: NetName=GND Pin=C4-1
+Removed Pin From Net: NetName=GND Pin=C5-1
+Removed Pin From Net: NetName=GND Pin=C6-1
+Removed Pin From Net: NetName=GND Pin=C7-1
+Removed Pin From Net: NetName=GND Pin=C8-1
+Removed Pin From Net: NetName=GND Pin=C9-1
+Removed Pin From Net: NetName=GND Pin=C10-1
+Removed Pin From Net: NetName=GND Pin=C11-1
+Removed Pin From Net: NetName=GND Pin=C12-1
+Removed Pin From Net: NetName=GND Pin=C13-1
+Removed Pin From Net: NetName=GND Pin=C14-1
+Removed Pin From Net: NetName=STLK_MCO Pin=C14-2
+Removed Pin From Net: NetName=GND Pin=C15-1
+Removed Pin From Net: NetName=GND Pin=C16-1
+Removed Pin From Net: NetName=GND Pin=C19-1
+Removed Pin From Net: NetName=GND Pin=C20-1
+Removed Pin From Net: NetName=GND Pin=C21-1
+Removed Pin From Net: NetName=GND Pin=C22-1
+Removed Pin From Net: NetName=GND Pin=C23-1
+Removed Pin From Net: NetName=GND Pin=C24-1
+Removed Pin From Net: NetName=GND Pin=C25-1
+Removed Pin From Net: NetName=GND Pin=C26-1
+Removed Pin From Net: NetName=GND Pin=C27-1
+Removed Pin From Net: NetName=GND Pin=C28-1
+Removed Pin From Net: NetName=GND Pin=C29-1
+Removed Pin From Net: NetName=GND Pin=C30-1
+Removed Pin From Net: NetName=GND Pin=C31-1
+Removed Pin From Net: NetName=GND Pin=C32-1
+Removed Pin From Net: NetName=GND Pin=C33-1
+Removed Pin From Net: NetName=GND Pin=C34-1
+Removed Pin From Net: NetName=GND Pin=C35-1
+Removed Pin From Net: NetName=GND Pin=C36-1
+Removed Pin From Net: NetName=GND Pin=C37-1
+Removed Pin From Net: NetName=GND Pin=C38-1
+Removed Pin From Net: NetName=GND Pin=C39-1
+Removed Pin From Net: NetName=GND Pin=C40-1
+Removed Pin From Net: NetName=GND Pin=C43-1
+Removed Pin From Net: NetName=5V_USB_STLK Pin=C43-2
+Removed Pin From Net: NetName=GND Pin=CN1-5
+Removed Pin From Net: NetName=GND Pin=CN1-6
+Removed Pin From Net: NetName=GND Pin=CN1-7
+Removed Pin From Net: NetName=GND Pin=CN1-8
+Removed Pin From Net: NetName=GND Pin=CN1-9
+Removed Pin From Net: NetName=GND Pin=CN1-10
+Removed Pin From Net: NetName=GND Pin=CN1-11
+Removed Pin From Net: NetName=GND Pin=CN2-3
+Removed Pin From Net: NetName=VIN Pin=CN3-1
+Removed Pin From Net: NetName=GND Pin=CN3-2
+Removed Pin From Net: NetName=T_NRST Pin=CN3-3
+Removed Pin From Net: NetName=5V Pin=CN3-4
+Removed Pin From Net: NetName=PA2 Pin=CN3-5
+Removed Pin From Net: NetName=PA7 Pin=CN3-6
+Removed Pin From Net: NetName=PA6 Pin=CN3-7
+Removed Pin From Net: NetName=PA5 Pin=CN3-8
+Removed Pin From Net: NetName=PA4 Pin=CN3-9
+Removed Pin From Net: NetName=ARD_A2 Pin=CN3-10
+Removed Pin From Net: NetName=PA1 Pin=CN3-11
+Removed Pin From Net: NetName=PA0 Pin=CN3-12
+Removed Pin From Net: NetName=AVDD Pin=CN3-13
+Removed Pin From Net: NetName=3V3 Pin=CN3-14
+Removed Pin From Net: NetName=PB3 Pin=CN3-15
+Removed Pin From Net: NetName=PA9 Pin=CN4-1
+Removed Pin From Net: NetName=PA10 Pin=CN4-2
+Removed Pin From Net: NetName=T_NRST Pin=CN4-3
+Removed Pin From Net: NetName=GND Pin=CN4-4
+Removed Pin From Net: NetName=PA12 Pin=CN4-5
+Removed Pin From Net: NetName=PB0 Pin=CN4-6
+Removed Pin From Net: NetName=PB7 Pin=CN4-7
+Removed Pin From Net: NetName=PA15 Pin=CN4-8
+Removed Pin From Net: NetName=PB6 Pin=CN4-9
+Removed Pin From Net: NetName=PA8 Pin=CN4-12
+Removed Pin From Net: NetName=PA11 Pin=CN4-13
+Removed Pin From Net: NetName=PB5 Pin=CN4-14
+Removed Pin From Net: NetName=PB4 Pin=CN4-15
+Removed Pin From Net: NetName=5V_VIN Pin=D2-1
+Removed Pin From Net: NetName=GND Pin=LD1-1
+Removed Pin From Net: NetName=GND Pin=Q1-2
+Removed Pin From Net: NetName=5V Pin=R1-2
+Removed Pin From Net: NetName=GND Pin=R2-1
+Removed Pin From Net: NetName=3V3 Pin=R3-2
+Removed Pin From Net: NetName=T_NRST Pin=R4-1
+Removed Pin From Net: NetName=GND Pin=R5-1
+Removed Pin From Net: NetName=GND Pin=R6-1
+Removed Pin From Net: NetName=GND Pin=R7-1
+Removed Pin From Net: NetName=T_VCP_TX Pin=R9-1
+Removed Pin From Net: NetName=T_SWO Pin=R10-1
+Removed Pin From Net: NetName=STLK_MCO Pin=R11-2
+Removed Pin From Net: NetName=GND Pin=R15-1
+Removed Pin From Net: NetName=3V3 Pin=R16-2
+Removed Pin From Net: NetName=GND Pin=R20-1
+Removed Pin From Net: NetName=T_VCP_RX Pin=R21-2
+Removed Pin From Net: NetName=GND Pin=R22-1
+Removed Pin From Net: NetName=GND Pin=R24-1
+Removed Pin From Net: NetName=PA5 Pin=SB2-1
+Removed Pin From Net: NetName=PB7 Pin=SB2-2
+Removed Pin From Net: NetName=PA6 Pin=SB3-1
+Removed Pin From Net: NetName=PA15 Pin=SB3-2
+Removed Pin From Net: NetName=PB3 Pin=SB6-1
+Removed Pin From Net: NetName=PB8 Pin=SB7-1
+Removed Pin From Net: NetName=NetSB8_2 Pin=SB8-2
+Removed Pin From Net: NetName=NetSB10_2 Pin=SB11-2
+Removed Pin From Net: NetName=GND Pin=SB16-1
+Removed Pin From Net: NetName=GND Pin=U1-16
+Removed Pin From Net: NetName=GND Pin=U1-16
+Removed Pin From Net: NetName=GND Pin=U1-32
+Removed Pin From Net: NetName=GND Pin=U1-32
+Removed Pin From Net: NetName=GND Pin=U2-2
+Removed Pin From Net: NetName=GND Pin=U3-2
+Removed Pin From Net: NetName=GND Pin=U4-3
+Removed Pin From Net: NetName=GND Pin=U5-D5
+Removed Pin From Net: NetName=GND Pin=U5-D6
+Removed Pin From Net: NetName=GND Pin=U5-D7
+Removed Pin From Net: NetName=GND Pin=U5-D8
+Removed Pin From Net: NetName=GND Pin=U5-D9
+Removed Pin From Net: NetName=GND Pin=U5-F2
+Removed Pin From Net: NetName=GND Pin=U5-F6
+Removed Pin From Net: NetName=GND Pin=U5-F7
+Removed Pin From Net: NetName=GND Pin=U5-F8
+Removed Pin From Net: NetName=GND Pin=U5-F9
+Removed Pin From Net: NetName=GND Pin=U5-F10
+Removed Pin From Net: NetName=GND Pin=U5-F12
+Removed Pin From Net: NetName=GND Pin=U5-G2
+Removed Pin From Net: NetName=GND Pin=U5-G6
+Removed Pin From Net: NetName=GND Pin=U5-G7
+Removed Pin From Net: NetName=GND Pin=U5-G8
+Removed Pin From Net: NetName=GND Pin=U5-G9
+Removed Pin From Net: NetName=GND Pin=U5-G10
+Removed Pin From Net: NetName=GND Pin=U5-G12
+Removed Pin From Net: NetName=GND Pin=U5-H6
+Removed Pin From Net: NetName=GND Pin=U5-H7
+Removed Pin From Net: NetName=GND Pin=U5-H8
+Removed Pin From Net: NetName=GND Pin=U5-H9
+Removed Pin From Net: NetName=GND Pin=U5-H10
+Removed Pin From Net: NetName=GND Pin=U5-H12
+Removed Pin From Net: NetName=GND Pin=U5-J6
+Removed Pin From Net: NetName=GND Pin=U5-J7
+Removed Pin From Net: NetName=GND Pin=U5-J8
+Removed Pin From Net: NetName=GND Pin=U5-J9
+Removed Pin From Net: NetName=GND Pin=U5-J10
+Removed Pin From Net: NetName=GND Pin=U5-K6
+Removed Pin From Net: NetName=GND Pin=U5-K7
+Removed Pin From Net: NetName=GND Pin=U5-K8
+Removed Pin From Net: NetName=GND Pin=U5-K9
+Removed Pin From Net: NetName=GND Pin=U5-K10
+Removed Pin From Net: NetName=GND Pin=U5-M1
+Removed Pin From Net: NetName=GND Pin=U5-M8
+Removed Pin From Net: NetName=GND Pin=U5-M9
+Removed Pin From Net: NetName=GND Pin=U5-N1
+Removed Pin From Net: NetName=GND Pin=U6-2
+Removed Pin From Net: NetName=5V_USB_STLK Pin=U7-1
+Removed Pin From Net: NetName=GND Pin=U7-2
+Removed Pin From Net: NetName=GND Pin=X1-2
+Removed Pin From Net: NetName=GND Pin=X2-2
+Removed Pin From Net: NetName=GND Pin=X2-4
+Change Component Comment : Designator=R18 Old Comment= New Comment=10K
+Change Component Comment : Designator=R19 Old Comment= New Comment=10K
+Change Component Comment : Designator=R20 Old Comment= New Comment=10K
+Change Component Comment : Designator=R21 Old Comment= New Comment=10K
+Change Component Comment : Designator=R22 Old Comment= New Comment=10K
+Change Component Comment : Designator=R23 Old Comment= New Comment=10K
+Change Component Comment : Designator=LD4 Old Comment=LED_green New Comment=
+Change Component Comment : Designator=R16 Old Comment=Resistor New Comment=10K
+Change Component Comment : Designator=R24 Old Comment=Resistor New Comment=10K
+Change Component Comment : Designator=R25 Old Comment=Resistor New Comment=10K
+Change Component Designator: OldDesignator=HW1 NewDesignator=HW14
+Change component parameters: Designator = "B1"; Footprint = "SWI_C&K_ITT_KSS221G"; UniqueID = "\KUXBPWCC\QNVHKACM\XLOVVOBO"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Misc/C&K_switch_button_KSS221GLFS/C&K_SWITCH_KSS221GLFS.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1430"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-01335"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "C&K"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "KSS221GLFS"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Misc"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Checked"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "KSS221GLFS"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C15"; Footprint = "C0603"; UniqueID = "\KUXBPWCC\QNVHKACM\MDYVBGBT"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Capacitors/Yageo_Multilayer_capacitor_X5R_series_100pF_to_100uF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1274"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00009"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CC0603KRX5R7BB475"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "C0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Capacitor"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "4.7uF"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C16"; Footprint = "C0402"; UniqueID = "\KUXBPWCC\QNVHKACM\JXCTYNAH"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Capacitors/Yageo_Multilayer_Capacitor_X7R_series_100pF_to_22uF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1262"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00102"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CC0402KRX7R7BB104"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "C0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Capacitor"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C17"; Footprint = "C0402"; UniqueID = "\KUXBPWCC\QNVHKACM\SNMTUXKM"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Capacitors/Yageo_Multilayer_Capacitor_X7R_series_100pF_to_22uF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1262"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00102"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CC0402KRX7R7BB104"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "C0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Capacitor"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C18"; Footprint = "C0603"; UniqueID = "\KUXBPWCC\QNVHKACM\IMSAMDLM"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Capacitors/Yageo_Multilayer_capacitor_X5R_series_100pF_to_100uF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1274"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00010"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CC0603KRX5R7BB105"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "C0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Capacitor"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1uF"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C19"; Footprint = "C0402"; UniqueID = "\KUXBPWCC\QNVHKACM\OFURSCBT"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Capacitors/Yageo_Multilayer_Capacitor_X7R_series_100pF_to_22uF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1262"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00102"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CC0402KRX7R7BB104"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "C0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Capacitor"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C20"; Footprint = "C0402"; UniqueID = "\KUXBPWCC\QNVHKACM\RFBSMDVJ"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Capacitors/Yageo_Multilayer_Capacitor_X7R_series_100pF_to_22uF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1262"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00102"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CC0402KRX7R7BB104"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "C0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Capacitor"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C21"; Footprint = "C0402"; UniqueID = "\KUXBPWCC\QNVHKACM\BKILLHAD"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Capacitors/Yageo_Capacitor_NP0_16V-to-50V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1319"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00674"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CC0402CRNPO9BN6R8"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "C0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Capacitor"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "6.8pF"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C22"; Footprint = "C0402"; UniqueID = "\KUXBPWCC\QNVHKACM\USJDBNPK"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Capacitors/Yageo_Capacitor_NP0_16V-to-50V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1319"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00674"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CC0402CRNPO9BN6R8"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "C0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Capacitor"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "6.8pF"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C41"; Footprint = "C0805"; UniqueID = "\KUXBPWCC\MYLOOKTS\SKMSOPSO"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Capacitors/Yageo_Multilayer_capacitor_X5R_series_100pF_to_100uF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1274"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00014"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CC0805KRX5R8BB106"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "C0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Capacitor"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "10uF"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C42"; Footprint = "C0805"; UniqueID = "\KUXBPWCC\MYLOOKTS\GDKBHICX"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Capacitors/Yageo_Multilayer_capacitor_X5R_series_100pF_to_100uF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1274"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00014"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CC0805KRX5R8BB106"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "C0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Capacitor"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "10uF"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C44"; Footprint = "C0402"; UniqueID = "\KUXBPWCC\MYLOOKTS\OHDQJNKH"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Capacitors/Yageo_Multilayer_Capacitor_X7R_series_100pF_to_22uF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1262"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00102"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CC0402KRX7R7BB104"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "C0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Capacitor"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C45"; Footprint = "C0603"; UniqueID = "\KUXBPWCC\MYLOOKTS\SIGTMMYD"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Capacitors/Yageo_Multilayer_capacitor_X5R_series_100pF_to_100uF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1274"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00010"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CC0603KRX5R7BB105"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "C0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Capacitor"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1uF"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C46"; Footprint = "C0603"; UniqueID = "\KUXBPWCC\MYLOOKTS\HCOKOTUB"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Capacitors/Yageo_Multilayer_capacitor_X5R_series_100pF_to_100uF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1274"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00010"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CC0603KRX5R7BB105"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "C0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Capacitor"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1uF"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C47"; Footprint = "C0402"; UniqueID = "\KUXBPWCC\MYLOOKTS\ALRHRORH"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Capacitors/Yageo_Multilayer_Capacitor_X7R_series_100pF_to_22uF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1262"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00102"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CC0402KRX7R7BB104"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "C0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Capacitor"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Change component parameters: Designator = "D3"; Footprint = "DIO_SMA_1A_2K"; UniqueID = "\KUXBPWCC\MYLOOKTS\UWECCFNF"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Diodes/STM_SCHOTTKY_STPS1L30"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1378"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-01059"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "STMICROELECTRONICS"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "STPS1L30A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "DIO_SMA_1A_2K"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Diode"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO with ST control"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Footprint available"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "STPS1L30A"; VariantName = "[No Variations]"
+Change component parameters: Designator = "D4"; Footprint = "DIO_SOD323"; UniqueID = "\KUXBPWCC\MYLOOKTS\YAERYWHT"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "BMS_Part_Number"; Value = "9151097"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Diodes/STM_Diode_BAT60JFILM-SOD323"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1274"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00034"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "STMICROELECTRONICS"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "BAT60JFILM"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Diode"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO with ST control"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "BAT60JFILM"; VariantName = "[No Variations]"
+Change component parameters: Designator = "HW14"; Footprint = "LOGO_CE"; UniqueID = "\KUXBPWCC\XMIIQVWY\VPRKRVRL"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1331"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00626"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Mechanical"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "n/a"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "LOGO CE"; VariantName = "[No Variations]"
+Change component parameters: Designator = "JP1"; Footprint = "CON_WP_707-2-02-2-20-00"; UniqueID = "\KUXBPWCC\MYLOOKTS\VUPKIAAM"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Connectors/WPPRO_connector_707-series"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1441"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-01428"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "W & P Products"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "707-2-02-2-20-00"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Connector"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Checked"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "Shunt Fitted"; VariantName = "[No Variations]"
+Change component parameters: Designator = "L1"; Footprint = "L0603"; UniqueID = "\KUXBPWCC\QNVHKACM\IMJMYSEB"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Inductors/TaiTech_Bead_FCM1608_series"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1274"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00047"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "TAI-TECH"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "FCM1608KF-601T03"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Inductor"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "600R@100MHz"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R15"; Footprint = "R0603"; UniqueID = "\KUXBPWCC\QNVHKACM\HTTEJPGL"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Resistors/Yageo_Resistor_RC0603-series"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1319"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00220"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "RC0603FR-0710KL"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "R0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Resistor"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "10K"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R17"; Footprint = "R0402"; UniqueID = "\KUXBPWCC\MYLOOKTS\NNDTFNYS"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Resistors/Yageo_Resistor_RC0402-series"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MBxxxx"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00499"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "RC0402FR-07620RL"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "R0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Resistor"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "620R"; VariantName = "[No Variations]"
+Change component parameters: Designator = "SB1"; Footprint = "SOLDER-BRIDGE_R0603-0R"; UniqueID = "\KUXBPWCC\QNVHKACM\JCPCQTPE"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Resistors/Yageo_Resistor_RC0603-series"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1274"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00071"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "RC0603JR-070RL"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "SB0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Mechanical"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Change component parameters: Designator = "SB4"; Footprint = "SOLDER-BRIDGE_R0603-0R"; UniqueID = "\KUXBPWCC\QNVHKACM\OGQEEJQS"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Resistors/Yageo_Resistor_RC0603-series"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1274"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00071"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "RC0603JR-070RL"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "SB0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Mechanical"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Change component parameters: Designator = "SB5"; Footprint = "SOLDER-BRIDGE_R0603-0R"; UniqueID = "\KUXBPWCC\QNVHKACM\KQYPDDTT"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Resistors/Yageo_Resistor_RC0603-series"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1274"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00071"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "RC0603JR-070RL"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "SB0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Mechanical"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Change component parameters: Designator = "SB9"; Footprint = "SOLDER-BRIDGE_R0603-0R"; UniqueID = "\KUXBPWCC\QNVHKACM\QWEXSWJN"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Resistors/Yageo_Resistor_RC0603-series"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1274"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00071"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "RC0603JR-070RL"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "SB0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Mechanical"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Change component parameters: Designator = "SB10"; Footprint = "SOLDER-BRIDGE_R0603-0R"; UniqueID = "\KUXBPWCC\QNVHKACM\ATVOVJSV"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Resistors/Yageo_Resistor_RC0603-series"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1274"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00071"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "RC0603JR-070RL"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "SB0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Mechanical"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Change component parameters: Designator = "SB12"; Footprint = "SOLDER-BRIDGE_R0603-0R"; UniqueID = "\KUXBPWCC\QNVHKACM\FIKSOLME"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Resistors/Yageo_Resistor_RC0603-series"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1274"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00071"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "RC0603JR-070RL"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "SB0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Mechanical"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Change component parameters: Designator = "SB13"; Footprint = "SOLDER-BRIDGE_R0603-0R"; UniqueID = "\KUXBPWCC\QNVHKACM\IAJXETBW"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Resistors/Yageo_Resistor_RC0603-series"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1274"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00071"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "RC0603JR-070RL"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "SB0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Mechanical"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Change component parameters: Designator = "SB14"; Footprint = "SOLDER-BRIDGE_R0603-0R"; UniqueID = "\KUXBPWCC\QNVHKACM\FLXNKCFP"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Resistors/Yageo_Resistor_RC0603-series"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1274"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00071"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "RC0603JR-070RL"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "SB0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Mechanical"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Change component parameters: Designator = "SB16"; Footprint = "SOLDER-BRIDGE_R0603-0R"; UniqueID = "\KUXBPWCC\QNVHKACM\UXEJKSYR"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Resistors/Yageo_Resistor_RC0603-series"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1274"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00071"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "RC0603JR-070RL"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "SB0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Mechanical"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Change component parameters: Designator = "U1"; Footprint = "ICC_LQFP32_7X7_P080__UFQFPN32-EPAD_5X5_P050__DI"; UniqueID = "\KUXBPWCC\QNVHKACM\RHPHJXYP"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/IC/STM_MCU_STM32G4xx"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1430"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-01396"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "STMICROELECTRONICS"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "STM32G431KBT6"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "LQFP32-5V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "IC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO with ST control"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Checked"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "STM32G431KBT6"; VariantName = "[No Variations]"
+Change component parameters: Designator = "U2"; Footprint = "ESD_ST0201"; UniqueID = "\KUXBPWCC\QNVHKACM\ECNXGWVX"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "BMS_Part_Number"; Value = "9151132"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Diodes/STM_ESD_ESDALC6V1-1U2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1274"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00170"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "STMICROELECTRONICS"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "ESDALC6V1-1U2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Diode"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO with ST control"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "ESDALC6V1-1U2"; VariantName = "[No Variations]"
+Change component parameters: Designator = "U8"; Footprint = "REG_SOT223-TAB"; UniqueID = "\KUXBPWCC\MYLOOKTS\NTHBILTJ"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "BMS_Part_Number"; Value = "9176133"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/IC/STM_LDO_LD1117"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1274"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00088"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "STMICROELECTRONICS"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "LD1117S50TR"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "SOT-223"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "IC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO with ST control"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "LD1117S50TR"; VariantName = "[No Variations]"
+Change component parameters: Designator = "U9"; Footprint = "ICC_DFN6-EPAD_3X3_P095"; UniqueID = "\KUXBPWCC\MYLOOKTS\LGYYYJRD"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/IC/STM_LDO_LD39050PU"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1319"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00215"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "STMICROELECTRONICS"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "LD39050PU33R"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "DFN6 3x3mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "IC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO with ST control"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "LD39050PU33R"; VariantName = "[No Variations]"
+Change component parameters: Designator = "X2"; Footprint = "CRY_NX2016SA_4P"; UniqueID = "\KUXBPWCC\QNVHKACM\NDYAIVFH"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Crystal_Osc/NDK_NX2016SA 24MHz EXS00A-CS10820 (EXS10B-27366B)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1332"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-01036"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "NDK"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "NX2016SA 24MHz EXS00A-CS10820"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "(2016) 2.0 x 1.6 x 0.45 mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Crystal_Osc"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "ST"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Checked"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "24MHz"; VariantName = "[No Variations]"
+Change component parameters: Designator = "LD4"; Footprint = "LED_0603_GREEN"; UniqueID = "\KUXBPWCC\MYLOOKTS\CCALNFPK"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Display/Everlight_SMD-LED-GREEN_19-213SYGC-S530-XX-TR8-v3.doc"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1274"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00050"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "EVERLIGHT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "19-213SYGC/S530-E2/TR8"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "LED 0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Display"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "GREEN"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R25"; Footprint = "0603R"; UniqueID = "\KUXBPWCC\QNVHKACM\TQMBWGZU"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R23"; Footprint = "0603R"; UniqueID = "\KUXBPWCC\QNVHKACM\PNUYCZEX"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R24"; Footprint = "0603R"; UniqueID = "\KUXBPWCC\QNVHKACM\GXXSPZLU"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R16"; Footprint = "0603R"; UniqueID = "\KUXBPWCC\QNVHKACM\JXBOJQWD"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R18"; Footprint = "0603R"; UniqueID = "\KUXBPWCC\QNVHKACM\VNYBMSEJ"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R19"; Footprint = "0603R"; UniqueID = "\KUXBPWCC\QNVHKACM\WYMWFKOS"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R21"; Footprint = "0603R"; UniqueID = "\KUXBPWCC\QNVHKACM\XFHPWFFV"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R22"; Footprint = "0603R"; UniqueID = "\KUXBPWCC\QNVHKACM\JGCCOXHO"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R20"; Footprint = "0603R"; UniqueID = "\KUXBPWCC\QNVHKACM\EYDCLMVK"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Added Component: Designator=Q3(SOT23-BEC)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "ON Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "BCW72"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOT-23 Multicomp"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/BCW72/ON%20Semiconductor/view-part/569300/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=Q4(SOT23-BEC)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "ON Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "BCW72"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOT-23 Multicomp"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/BCW72/ON%20Semiconductor/view-part/569300/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=SW2(TE_3-1825910-1)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "EU_RoHS_Compliance"; Value = "Compliant"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "3-1825910-1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/3-1825910-1/TE%20Connectivity%20ALCOSWITCH%20Switches/view-part/452461/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "TE_purchase_URL"; Value = "https://www.te.com/usa-en/product-3-1825910-1.html?te_bu=Cor&te_type=disp&te_campaign=seda_glo_cor-seda-global-disp-prtnr-fy19-seda-model-bom-cta_sma-317_1&elqCampaignId=32493"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=PA4 Pin=Q3-C
+Added Pin To Net: NetName=PA5 Pin=Q4-C
+Added Pin To Net: NetName=PA4 Pin=R16-1
+Added Pin To Net: NetName=PA5 Pin=R18-2
+Added Pin To Net: NetName=PB6 Pin=R19-2
+Added Pin To Net: NetName=PB6 Pin=R20-1
+Added Pin To Net: NetName=PA6 Pin=R24-2
+Added Pin To Net: NetName=PA6 Pin=R25-1
+Added Pin To Net: NetName=PB4 Pin=SW2-3
+Added Pin To Net: NetName=PB4 Pin=SW2-4
+Change Net Name : Old Net Name=NetSB8_2 New Net Name=NetSB9_2
+Change Net Color : Old Net Color=Aqua New Net Color=Default
+Added Pin To Net: NetName=+1.5V Pin=R22-2
+Added Pin To Net: NetName=+1.5V Pin=R23-1
+Added Net: Name=+1.5V
+Added Pin To Net: NetName=+3V3 Pin=R16-2
+Added Pin To Net: NetName=+3V3 Pin=R18-1
+Added Pin To Net: NetName=+3V3 Pin=R23-2
+Added Net: Name=+3V3
+Added Net: Name=MCO
+Added Pin To Net: NetName=NetQ3_B Pin=Q3-B
+Added Pin To Net: NetName=NetQ3_B Pin=R21-2
+Added Net: Name=NetQ3_B
+Added Pin To Net: NetName=NetQ4_B Pin=Q4-B
+Added Net: Name=NetQ4_B
+Added Net: Name=NRST
+Added Net: Name=PA4*
+Added Net: Name=PA5*
+Added Pin To Net: NetName=PA6* Pin=R24-1
+Added Net: Name=PA6*
+Added Net: Name=PA7*
+Added Pin To Net: NetName=PA13 Pin=U1-23
+Added Pin To Net: NetName=PA13 Pin=U1-23
+Added Net: Name=PA13
+Added Pin To Net: NetName=PA14 Pin=U1-24
+Added Pin To Net: NetName=PA14 Pin=U1-24
+Added Net: Name=PA14
+Added Pin To Net: NetName=PB6* Pin=R19-1
+Added Net: Name=PB6*
+Added Net: Name=SWCLK
+Added Net: Name=SWDIO
+Added Net: Name=VCP_RX
+Added Net: Name=VCP_TX
+Added Class: Name=Mechanical
+Added Class: Name=U_Power
+Added Class: Name=U_STM32_microcontroller_IOs
+Added Class: Name=PA[0..15]
+Added Class: Name=PB[0..8]
+Added Class: Name=PF[0..1]
+Added Room: Name=Mechanical
+Added Room: Name=U_Power
+Added Room: Name=U_STM32_microcontroller_IOs

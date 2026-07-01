@@ -1,0 +1,79 @@
+Removed Pin From Net: NetName=GND Pin=C5-1
+Removed Pin From Net: NetName=GND Pin=C6-1
+Removed Pin From Net: NetName=5V_VIN Pin=C6-2
+Removed Member From Class: ClassName=FissureMeter_v02 Member=C5
+Removed Member From Class: ClassName=FissureMeter_v02 Member=C6
+Change Component Designator: OldDesignator=U? NewDesignator=U3
+Change Component Designator: OldDesignator=U? NewDesignator=U4
+Change Component Designator: OldDesignator=U? NewDesignator=U6
+Added Component: Designator=CONN1(CONN8PF)
+Add component. Clean all parameters for all variants
+Added Component: Designator=CONN2(PowerConn2p)
+Add component. Clean all parameters for all variants
+Added Component: Designator=CONN3(CONN8PF)
+Add component. Clean all parameters for all variants
+Added Component: Designator=CONN4(CONN8PF)
+Add component. Clean all parameters for all variants
+Added Component: Designator=U7(DC-DC)
+Add component. Clean all parameters for all variants
+Added Pin To Net: NetName=PA10 Pin=CONN1-1
+Added Pin To Net: NetName=GND Pin=CONN1-2
+Added Pin To Net: NetName=3V3 Pin=CONN1-7
+Added Pin To Net: NetName=PA9 Pin=CONN1-8
+Added Pin To Net: NetName=T_VCP_TX Pin=CONN3-1
+Added Pin To Net: NetName=T_SWO Pin=CONN3-2
+Added Pin To Net: NetName=T_VCP_RX Pin=CONN3-3
+Added Pin To Net: NetName=STLK_MCO Pin=CONN3-4
+Added Pin To Net: NetName=T_SWCLK Pin=CONN3-5
+Added Pin To Net: NetName=GND Pin=CONN3-6
+Added Pin To Net: NetName=T_SWDIO Pin=CONN3-7
+Added Pin To Net: NetName=T_NRST Pin=CONN3-8
+Added Pin To Net: NetName=PA4* Pin=CONN4-1
+Added Pin To Net: NetName=PB6* Pin=CONN4-2
+Added Pin To Net: NetName=PA5* Pin=CONN4-3
+Added Pin To Net: NetName=PA6* Pin=CONN4-4
+Added Pin To Net: NetName=GND Pin=CONN4-5
+Added Pin To Net: NetName=PA7* Pin=CONN4-6
+Added Pin To Net: NetName=+3V3 Pin=CONN4-7
+Added Pin To Net: NetName=+1.5V Pin=CONN4-8
+Added Pin To Net: NetName=GND Pin=U3-1
+Added Pin To Net: NetName=3V3 Pin=U3-5
+Added Pin To Net: NetName=GND Pin=U4-6
+Added Pin To Net: NetName=GND Pin=U7-3
+Added Pin To Net: NetName=4.1V Pin=U4-2
+Added Pin To Net: NetName=4.1V Pin=U7-4
+Added Net: Name=4.1V
+Added Pin To Net: NetName=CH_PD Pin=CONN1-3
+Added Pin To Net: NetName=CH_PD Pin=U3-7
+Added Net: Name=CH_PD
+Added Pin To Net: NetName=Gpio0 Pin=CONN1-6
+Added Pin To Net: NetName=Gpio0 Pin=U3-3
+Added Net: Name=Gpio0
+Added Pin To Net: NetName=Gpio2 Pin=CONN1-4
+Added Pin To Net: NetName=Gpio2 Pin=U3-2
+Added Net: Name=Gpio2
+Added Pin To Net: NetName=NetCONN2_1 Pin=CONN2-1
+Added Pin To Net: NetName=NetCONN2_1 Pin=U7-2
+Added Net: Name=NetCONN2_1
+Added Pin To Net: NetName=NetCONN2_2 Pin=CONN2-2
+Added Pin To Net: NetName=NetCONN2_2 Pin=U7-1
+Added Net: Name=NetCONN2_2
+Added Pin To Net: NetName=NetJP2_1 Pin=U4-4
+Added Net: Name=NetJP2_1
+Added Pin To Net: NetName=NetJP3_1 Pin=U3-4
+Added Net: Name=NetJP3_1
+Added Net: Name=NetJP4_1
+Added Pin To Net: NetName=NetJP5_1 Pin=U3-8
+Added Net: Name=NetJP5_1
+Added Pin To Net: NetName=NetR2_2 Pin=U4-5
+Added Net: Name=NetR2_2
+Added Pin To Net: NetName=Reset Pin=CONN1-5
+Added Pin To Net: NetName=Reset Pin=U3-6
+Added Net: Name=Reset
+Added Member To Class: ClassName=FissureMeter_v02 Member=Component CONN1 CONN8PF
+Added Member To Class: ClassName=FissureMeter_v02 Member=Component CONN2 PowerConn2p
+Added Member To Class: ClassName=FissureMeter_v02 Member=Component CONN3 CONN8PF
+Added Member To Class: ClassName=FissureMeter_v02 Member=Component CONN4 CONN8PF
+Added Member To Class: ClassName=FissureMeter_v02 Member=Component U3 ESP01 / ESP8266
+Added Member To Class: ClassName=FissureMeter_v02 Member=Component U4 4.1V
+Added Member To Class: ClassName=FissureMeter_v02 Member=Component U7 DC-DC

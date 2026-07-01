@@ -1,0 +1,154 @@
+Configuration	NewMicroTeste
+STM32CubeMX 	6.0.1
+Date	10/26/2020
+MCU	STM32F103C8Tx
+
+
+
+PERIPHERALS	MODES	FUNCTIONS	PINS
+ADC1	IN9	ADC1_IN9	PB1
+I2C1	I2C	I2C1_SCL	PB6
+I2C1	I2C	I2C1_SDA	PB7
+RCC	Crystal/Ceramic Resonator	RCC_OSC_IN	PD0-OSC_IN
+RCC	Crystal/Ceramic Resonator	RCC_OSC_OUT	PD1-OSC_OUT
+RCC	Crystal/Ceramic Resonator	RCC_OSC32_IN	PC14-OSC32_IN
+RCC	Crystal/Ceramic Resonator	RCC_OSC32_OUT	PC15-OSC32_OUT
+RTC	Activate Clock Source	RTC_VS_RTC_Activate	VP_RTC_VS_RTC_Activate
+RTC	Activate Calendar	RTC_VS_RTC_Calendar	VP_RTC_VS_RTC_Calendar
+SYS	Serial Wire	SYS_JTCK-SWCLK	PA14
+SYS	Serial Wire	SYS_JTMS-SWDIO	PA13
+SYS	SysTick	SYS_VS_Systick	VP_SYS_VS_Systick
+USART1	Asynchronous	USART1_RX	PA10
+USART1	Asynchronous	USART1_TX	PA9
+USART2	Asynchronous	USART2_RX	PA3
+USART2	Asynchronous	USART2_TX	PA2
+USART3	Asynchronous	USART3_RX	PB11
+USART3	Asynchronous	USART3_TX	PB10
+
+
+
+Pin Nb	PINs	FUNCTIONs	LABELs
+2	PC13-TAMPER-RTC	GPIO_Output	Load03
+3	PC14-OSC32_IN	RCC_OSC32_IN	
+4	PC15-OSC32_OUT	RCC_OSC32_OUT	
+5	PD0-OSC_IN	RCC_OSC_IN	
+6	PD1-OSC_OUT	RCC_OSC_OUT	
+10	PA0-WKUP	GPIO_Input	Echo
+11	PA1	GPIO_Output	OnOff
+12	PA2	USART2_TX	USART2_TX_STLINK
+13	PA3	USART2_RX	USART2_RX_STLINK
+14	PA4	GPIO_Input	Clock
+15	PA5	GPIO_Input	Data
+16	PA6	GPIO_Output	DS18B20
+17	PA7	GPIO_Output	mm_inch
+18	PB0	GPIO_Input	PushButton
+19	PB1	ADC1_IN9	BattLevel
+20	PB2	GPIO_Output	Trigg
+21	PB10	USART3_TX	TX_IOT2
+22	PB11	USART3_RX	RX_IOT2
+25	PB12	GPIO_Input	C1
+26	PB13	GPIO_Input	C2
+27	PB14	GPIO_Input	C3
+28	PB15	GPIO_Input	C4
+29	PA8	GPIO_Output	ZeroPoint
+30	PA9	USART1_TX	TX_IOT
+31	PA10	USART1_RX	RX_IOT
+32	PA11	GPIO_Output	Load01
+33	PA12	GPIO_Output	Load02
+34	PA13	SYS_JTMS-SWDIO	
+37	PA14	SYS_JTCK-SWCLK	
+38	PA15	GPIO_Output	R1
+39	PB3	GPIO_Output	R2
+40	PB4	GPIO_Output	R3
+41	PB5	GPIO_Output	R4
+42	PB6	I2C1_SCL	
+43	PB7	I2C1_SDA	
+45	PB8	GPIO_Input	Sens02
+46	PB9	GPIO_Input	Sens01
+PERIPHERALS	MODES	FUNCTIONS	PINS
+ADC1	IN9	ADC1_IN9	PB1
+I2C1	I2C	I2C1_SCL	PB6
+I2C1	I2C	I2C1_SDA	PB7
+RCC	Crystal/Ceramic Resonator	RCC_OSC_IN	PD0-OSC_IN
+RCC	Crystal/Ceramic Resonator	RCC_OSC_OUT	PD1-OSC_OUT
+RCC	Crystal/Ceramic Resonator	RCC_OSC32_IN	PC14-OSC32_IN
+RCC	Crystal/Ceramic Resonator	RCC_OSC32_OUT	PC15-OSC32_OUT
+RTC	Activate Clock Source	RTC_VS_RTC_Activate	VP_RTC_VS_RTC_Activate
+RTC	Activate Calendar	RTC_VS_RTC_Calendar	VP_RTC_VS_RTC_Calendar
+SYS	Serial Wire	SYS_JTCK-SWCLK	PA14
+SYS	Serial Wire	SYS_JTMS-SWDIO	PA13
+SYS	SysTick	SYS_VS_Systick	VP_SYS_VS_Systick
+USART1	Asynchronous	USART1_RX	PA10
+USART1	Asynchronous	USART1_TX	PA9
+USART2	Asynchronous	USART2_RX	PA3
+USART2	Asynchronous	USART2_TX	PA2
+USART3	Asynchronous	USART3_RX	PB11
+USART3	Asynchronous	USART3_TX	PB10
+
+
+
+Pin Nb	PINs	FUNCTIONs	LABELs
+2	PC13-TAMPER-RTC	GPIO_Output	Load03
+3	PC14-OSC32_IN	RCC_OSC32_IN	
+4	PC15-OSC32_OUT	RCC_OSC32_OUT	
+5	PD0-OSC_IN	RCC_OSC_IN	
+6	PD1-OSC_OUT	RCC_OSC_OUT	
+10	PA0-WKUP	GPIO_Input	Echo
+11	PA1	GPIO_Output	OnOff
+12	PA2	USART2_TX	USART2_TX_STLINK
+13	PA3	USART2_RX	USART2_RX_STLINK
+14	PA4	GPIO_Input	Clock
+15	PA5	GPIO_Input	Data
+16	PA6	GPIO_Output	DS18B20
+17	PA7	GPIO_Output	mm_inch
+18	PB0	GPIO_Input	PushButton
+19	PB1	ADC1_IN9	BattLevel
+20	PB2	GPIO_Output	Trigg
+21	PB10	USART3_TX	TX_IOT2
+22	PB11	USART3_RX	RX_IOT2
+25	PB12	GPIO_Input	C1
+26	PB13	GPIO_Input	C2
+27	PB14	GPIO_Input	C3
+28	PB15	GPIO_Input	C4
+29	PA8	GPIO_Output	ZeroPoint
+30	PA9	USART1_TX	TX_IOT
+31	PA10	USART1_RX	RX_IOT
+32	PA11	GPIO_Output	Load01
+33	PA12	GPIO_Output	Load02
+34	PA13	SYS_JTMS-SWDIO	
+37	PA14	SYS_JTCK-SWCLK	
+38	PA15	GPIO_Output	R1
+39	PB3	GPIO_Output	R2
+40	PB4	GPIO_Output	R3
+41	PB5	GPIO_Output	R4
+42	PB6	I2C1_SCL	
+43	PB7	I2C1_SDA	
+45	PB8	GPIO_Input	Sens02
+46	PB9	GPIO_Input	Sens01
+
+
+
+SOFTWARE PROJECT
+
+Project Settings : 
+Project Name : NewMicroTeste
+Project Folder : C:\Users\TRABALHO_PC\Desktop\PROJECT ARM STM32\NewMicroTeste
+Toolchain / IDE : STM32CubeIDE
+Firmware Package Name and Version : STM32Cube FW_F1 V1.8.2
+
+
+Code Generation Settings : 
+STM32Cube MCU packages and embedded software packs : Copy only the necessary library files
+Generate peripheral initialization as a pair of '.c/.h' files per peripheral : No
+Backup previously generated files when re-generating : No
+Delete previously generated files when not re-generated : Yes
+Set all free pins as analog (to optimize the power consumption) : No
+
+
+Toolchains Settings : 
+Compiler Optimizations : 
+
+
+
+
+

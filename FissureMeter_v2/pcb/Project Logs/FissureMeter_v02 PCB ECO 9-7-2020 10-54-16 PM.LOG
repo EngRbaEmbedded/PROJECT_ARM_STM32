@@ -1,0 +1,111 @@
+Removed Pin From Net: NetName=NetC6_1 Pin=C6-1
+Removed Pin From Net: NetName=GND Pin=C6-2
+Removed Pin From Net: NetName=GND Pin=C7-2
+Change Component Footprint: Designator=C5 Old Footprint=0603C New Footprint=RAD-0.3
+Change Component Footprint: Designator=C6 Old Footprint=0603C New Footprint=RAD-0.3
+Change Component Footprint: Designator=C7 Old Footprint=0603C New Footprint=RAD-0.3
+Change Component Footprint: Designator=L1 Old Footprint=0603L New Footprint=0402-A
+Change Component Footprint: Designator=R5 Old Footprint=0603R New Footprint=AXIAL-0.3
+Change Component Footprint: Designator=SW2 Old Footprint=minipushbutton2 New Footprint=TE_3-1825910-1
+Change Component Footprint: Designator=B1 Old Footprint=MiniPushButton New Footprint=SPST-2
+Change Component Footprint: Designator=R2 Old Footprint=R_0603 New Footprint=AXIAL-0.3
+Change Component Footprint: Designator=R3 Old Footprint=R_0603 New Footprint=AXIAL-0.3
+Change Component Footprint: Designator=R4 Old Footprint=R_0603 New Footprint=AXIAL-0.3
+Change Component Footprint: Designator=R16 Old Footprint=R_0603 New Footprint=AXIAL-0.3
+Change Component Footprint: Designator=R18 Old Footprint=R_0603 New Footprint=AXIAL-0.3
+Change Component Footprint: Designator=R19 Old Footprint=R_0603 New Footprint=AXIAL-0.3
+Change Component Footprint: Designator=R20 Old Footprint=R_0603 New Footprint=AXIAL-0.3
+Change Component Footprint: Designator=R21 Old Footprint=R_0603 New Footprint=AXIAL-0.3
+Change Component Footprint: Designator=R22 Old Footprint=R_0603 New Footprint=AXIAL-0.3
+Change Component Footprint: Designator=R23 Old Footprint=R_0603 New Footprint=AXIAL-0.3
+Change Component Footprint: Designator=R24 Old Footprint=R_0603 New Footprint=AXIAL-0.3
+Change Component Footprint: Designator=R25 Old Footprint=R_0603 New Footprint=AXIAL-0.3
+Change Component Footprint: Designator=R26 Old Footprint=R_0603 New Footprint=AXIAL-0.3
+Change Component Footprint: Designator=R27 Old Footprint=R_0603 New Footprint=AXIAL-0.3
+Change Component Footprint: Designator=R28 Old Footprint=R_0603 New Footprint=AXIAL-0.3
+Change Component Footprint: Designator=Q3 Old Footprint=SOT23-BEC_3D New Footprint=SOT23-BEC
+Change Component Footprint: Designator=Q4 Old Footprint=SOT23-BEC_3D New Footprint=SOT23-BEC
+Change Component Footprint: Designator=J2 Old Footprint=TEL CONNECTOR_ssd1306 New Footprint=TE_1-1705949-1
+Change Component Comment : Designator=C6 Old Comment=4.3pF New Comment=Cap
+Change Component Comment : Designator=C7 Old Comment=4.3pF New Comment=Cap
+Change Component Comment : Designator=R2 Old Comment=10K New Comment=Res1
+Change Component Comment : Designator=R3 Old Comment=10K New Comment=Res1
+Change Component Comment : Designator=R4 Old Comment=10K New Comment=Res1
+Change Component Comment : Designator=R5 Old Comment=10K New Comment=Res1
+Change Component Comment : Designator=R16 Old Comment=10K New Comment=Res1
+Change Component Comment : Designator=R18 Old Comment=10K New Comment=Res1
+Change Component Comment : Designator=R19 Old Comment=10K New Comment=Res1
+Change Component Comment : Designator=R20 Old Comment=10K New Comment=Res1
+Change Component Comment : Designator=R21 Old Comment=10K New Comment=Res1
+Change Component Comment : Designator=R22 Old Comment=10K New Comment=Res1
+Change Component Comment : Designator=R23 Old Comment=10K New Comment=Res1
+Change Component Comment : Designator=R24 Old Comment=10K New Comment=Res1
+Change Component Comment : Designator=R25 Old Comment=10K New Comment=Res1
+Change Component Comment : Designator=R26 Old Comment=10K New Comment=Res1
+Change Component Comment : Designator=R27 Old Comment=10K New Comment=Res1
+Change Component Comment : Designator=R28 Old Comment=10K New Comment=Res1
+Change Component Comment : Designator=C5 Old Comment=100nF New Comment=Cap
+Change Component Comment : Designator=L1 Old Comment=BEAD New Comment=Inductor
+Change Component Comment : Designator=B1 Old Comment=KSS221G New Comment=SW-PB
+Change Component Library : Designator=C6 Old Library=* New Library=Miscellaneous Devices.IntLib
+Change Component Library : Designator=C7 Old Library=* New Library=Miscellaneous Devices.IntLib
+Change component parameters: Designator = "B1"; Footprint = "SPST-2"; UniqueID = "\VYEEVATV"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageDescription"; Value = "Switch; 2 Leads"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageReference"; Value = "SPST-2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Published"; Value = "24-Mar-1999"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C5"; Footprint = "RAD-0.3"; UniqueID = "\HXLOHYDU"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageDescription"; Value = "Radial Cap, Thru-Hole; 2 Leads; 0.3 in Pin Spacing"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageReference"; Value = "RAD-0.3"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "100pF"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R5"; Footprint = "AXIAL-0.3"; UniqueID = "\UJLSOWXD"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageDescription"; Value = "Axial Device, Thru-Hole; 2 Leads; 0.3 in Pin Spacing"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.3"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Change component parameters: Designator = "L1"; Footprint = "0402-A"; UniqueID = "\PRYMAYCQ"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Code_IEC"; Value = "1005"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Code_JEITA"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "LatestRevisionDate"; Value = "29-May-2009"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "LatestRevisionNote"; Value = "IPC-7351 Footprint Added."; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageDescription"; Value = "Chip Inductor"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageReference"; Value = "0402-A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "10mH"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C6"; Footprint = "RAD-0.3"; UniqueID = "\ACMDBCWN"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageDescription"; Value = "Radial Cap, Thru-Hole; 2 Leads; 0.3 in Pin Spacing"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageReference"; Value = "RAD-0.3"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "100pF"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C7"; Footprint = "RAD-0.3"; UniqueID = "\YYBYJTTP"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageDescription"; Value = "Radial Cap, Thru-Hole; 2 Leads; 0.3 in Pin Spacing"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageReference"; Value = "RAD-0.3"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "100pF"; VariantName = "[No Variations]"
+Change Net Name : Old Net Name=NetC6_1 New Net Name=NetJP8_2
+Added Pin To Net: NetName=NetU1_3 Pin=U1-3
+Added Pin To Net: NetName=NetU1_3 Pin=U1-3
+Added Pin To Net: NetName=NetU1_3 Pin=X1-2
+Added Net: Name=NetU1_3

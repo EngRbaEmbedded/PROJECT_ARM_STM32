@@ -1,0 +1,106 @@
+
+
+Falling Edge Overshoot
+
+The following nets have values outside defined tolerance levels :
+SWCLK           (Actual Value =  598.0m , Tolerance =  464.3m )
+SWDIO           (Actual Value =  598.0m , Tolerance =  464.3m )
+VCP_RX          (Actual Value =  589.5m , Tolerance =  464.8m )
+VCP_TX          (Actual Value =  589.5m , Tolerance =  464.8m )
+
+
+Falling Edge Undershoot
+
+The following nets have values outside defined tolerance levels :
+
+
+Rising Edge Overshoot
+
+The following nets have values outside defined tolerance levels :
+NetCONN5_1      (Actual Value =  471.3m , Tolerance =  465.6m )
+NetCONN5_3      (Actual Value =  471.3m , Tolerance =  465.6m )
+SWCLK           (Actual Value =  568.5m , Tolerance =  464.3m )
+SWDIO           (Actual Value =  568.5m , Tolerance =  464.3m )
+
+
+Rising Edge Undershoot
+
+The following nets have values outside defined tolerance levels :
+
+
+The following nets were not able to be analysed :
+
++1.5V
+5V_regulated
+CH_PD
+CLOCK
+DATA
+NetDrv1_G
+NetDrv2_G
+NetQ1_B
+NetQ2_B
+NetQ3_B
+NetQ4_B
+NetR15_1
+On/Off ->GND
+PA1
+PA4
+PA5
+PA7
+PA8
+PB7 RX
+VDD
+Zero point ->GND
+mm/inch ->GND
++12V
+3V3
+4.1V
+5V stlink
+NetC1_2
+NetJ6_2
+NetLD1_1
+AGND
+AVDD
+NetJ14_1
+Batt_level
+BOOT0
+Bot1
+C1
+C2
+C3
+C4
+Echo
+NetCONN6_3
+Gpio0
+PB6 TX
+Gpio2
+MCO
+NRST
+NetBT_1-
+NetC6_2
+NetC7_2
+NetCONN5_2
+NetCONN5_4
+NetCONN5_5
+NetCONN5_7
+NetCONN5_6
+NetCONN9_3
+NetCONN10_3
+NetJ5_1
+NetR11_2
+NetJ5_2
+NetR13_2
+NetJ8_1
+NetJ9_1
+NetJ11_1
+NetR2_2
+NetJ12_1
+NetJ20_2
+R1
+R2
+R3
+R4
+SCL
+SDA
+T_NRST
+Trig

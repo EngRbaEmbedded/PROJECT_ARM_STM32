@@ -1,0 +1,30 @@
+Removed Pin From Net: NetName=GND Pin=BATT 4.2V-2-
+Removed Pin From Net: NetName=GND Pin=SOURCE IN-2
+Removed Pin From Net: NetName=GND Pin=U7-1
+Added Component: Designator=D3(DIOM5227X270N)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "ON Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "S1M"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "DO-214AC-214 ON Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/S1M/ON%20Semiconductor/view-part/1653505/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=D4(DIOM5227X270N)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "ON Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "S1M"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "DO-214AC-214 ON Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/S1M/ON%20Semiconductor/view-part/1653505/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=D4-C
+Added Pin To Net: NetName=NetBT_2- Pin=BATT 4.2V-2-
+Added Pin To Net: NetName=NetBT_2- Pin=D3-A
+Added Pin To Net: NetName=NetBT_2- Pin=D4-A
+Added Pin To Net: NetName=NetBT_2- Pin=U7-1
+Added Net: Name=NetBT_2-
+Added Pin To Net: NetName=NetCONN2_2 Pin=SOURCE IN-2
+Added Pin To Net: NetName=NetCONN2_2 Pin=D3-C
+Added Net: Name=NetCONN2_2

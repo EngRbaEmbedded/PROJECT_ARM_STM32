@@ -1,0 +1,33 @@
+Change Component Designator: OldDesignator=U NewDesignator=U9
+Change Component Description : Designator=Drv1 Old Description=? Surface Mount
+? Advanced Process Technology
+? Ultra Low On-Resistance
+? Dynamic dv/dt Rating
+? Fast Switching
+? Fully Avalanche Rated
+? Lead-Free New Description=? Surface Mount
+? Advanced Process Technology
+? Ultra Low On-Resistance
+? Dynamic dv/dt Rating
+? Fast Switching
+? Fully Avalanche Rated
+? Lead-Free 
+Change Component Description : Designator=Drv2 Old Description=? Surface Mount
+? Advanced Process Technology
+? Ultra Low On-Resistance
+? Dynamic dv/dt Rating
+? Fast Switching
+? Fully Avalanche Rated
+? Lead-Free New Description=? Surface Mount
+? Advanced Process Technology
+? Ultra Low On-Resistance
+? Dynamic dv/dt Rating
+? Fast Switching
+? Fully Avalanche Rated
+? Lead-Free 
+Added Component: Designator=U6(PCBComponent_1)
+Add component. Clean all parameters for all variants
+Added Pin To Net: NetName=GND Pin=U6-1
+Added Pin To Net: NetName=4.1V Pin=U6-2
+Added Pin To Net: NetName=SDA Pin=U6-3
+Added Pin To Net: NetName=SCL Pin=U6-4

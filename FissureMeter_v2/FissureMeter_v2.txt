@@ -1,0 +1,100 @@
+Configuration	FissureMeter_v2
+STM32CubeMX 	6.0.1
+Date	10/25/2020
+MCU	STM32G431KBTx
+
+
+
+PERIPHERALS	MODES	FUNCTIONS	PINS
+I2C1	I2C	I2C1_SCL	PA15
+I2C1	I2C	I2C1_SDA	PB7
+RTC	Activate RTC Clock Source	RTC_VS_RTC_Activate	VP_RTC_VS_RTC_Activate
+RTC	RTC Enabled	RTC_VS_RTC_Calendar	VP_RTC_VS_RTC_Calendar
+SYS	Serial Wire	SYS_JTCK-SWCLK	PA14
+SYS	Serial Wire	SYS_JTMS-SWDIO	PA13
+SYS	SysTick	SYS_VS_Systick	VP_SYS_VS_Systick
+SYS	Dead Battery Signals disabled	SYS_VS_DBSignals	VP_SYS_VS_DBSignals
+USART1	Asynchronous	USART1_RX	PA10
+USART1	Asynchronous	USART1_TX	PA9
+USART2	Asynchronous	USART2_RX	PA3
+USART2	Asynchronous	USART2_TX	PA2
+
+
+
+Pin Nb	PINs	FUNCTIONs	LABELs
+7	PA2	USART2_TX	USART2_TX [ST-LINKV3E_VCP_RX]
+8	PA3	USART2_RX	USART2_RX [ST-LINKV3E_VCP_TX]
+9	PA4	GPIO_Input	Clock
+10	PA5	GPIO_Input	Data
+11	PA6	GPIO_Output	mm_inch
+12	PA7	GPIO_Output	ZeroPoint
+19	PA9	USART1_TX	TX_IOT
+20	PA10	USART1_RX	RX_IOT
+23	PA13	SYS_JTMS-SWDIO	T_SWDIO
+24	PA14	SYS_JTCK-SWCLK	T_SWCLK
+25	PA15	I2C1_SCL	
+26	PB3*	SYS_JTDO-SWO	T_SWO
+27	PB4	GPIO_Input	PushButton
+29	PB6	GPIO_Output	OnOff
+30	PB7	I2C1_SDA	
+31	PB8-BOOT0	GPIO_Output	LD2 [green]
+PERIPHERALS	MODES	FUNCTIONS	PINS
+I2C1	I2C	I2C1_SCL	PA15
+I2C1	I2C	I2C1_SDA	PB7
+RTC	Activate RTC Clock Source	RTC_VS_RTC_Activate	VP_RTC_VS_RTC_Activate
+RTC	RTC Enabled	RTC_VS_RTC_Calendar	VP_RTC_VS_RTC_Calendar
+SYS	Serial Wire	SYS_JTCK-SWCLK	PA14
+SYS	Serial Wire	SYS_JTMS-SWDIO	PA13
+SYS	SysTick	SYS_VS_Systick	VP_SYS_VS_Systick
+SYS	Dead Battery Signals disabled	SYS_VS_DBSignals	VP_SYS_VS_DBSignals
+USART1	Asynchronous	USART1_RX	PA10
+USART1	Asynchronous	USART1_TX	PA9
+USART2	Asynchronous	USART2_RX	PA3
+USART2	Asynchronous	USART2_TX	PA2
+
+
+
+Pin Nb	PINs	FUNCTIONs	LABELs
+7	PA2	USART2_TX	USART2_TX [ST-LINKV3E_VCP_RX]
+8	PA3	USART2_RX	USART2_RX [ST-LINKV3E_VCP_TX]
+9	PA4	GPIO_Input	Clock
+10	PA5	GPIO_Input	Data
+11	PA6	GPIO_Output	mm_inch
+12	PA7	GPIO_Output	ZeroPoint
+19	PA9	USART1_TX	TX_IOT
+20	PA10	USART1_RX	RX_IOT
+23	PA13	SYS_JTMS-SWDIO	T_SWDIO
+24	PA14	SYS_JTCK-SWCLK	T_SWCLK
+25	PA15	I2C1_SCL	
+26	PB3*	SYS_JTDO-SWO	T_SWO
+27	PB4	GPIO_Input	PushButton
+29	PB6	GPIO_Output	OnOff
+30	PB7	I2C1_SDA	
+31	PB8-BOOT0	GPIO_Output	LD2 [green]
+
+
+
+SOFTWARE PROJECT
+
+Project Settings : 
+Project Name : FissureMeter_v2
+Project Folder : C:\Users\TRABALHO_PC\Desktop\PROJECT ARM STM32\FissureMeter_v2
+Toolchain / IDE : STM32CubeIDE
+Firmware Package Name and Version : STM32Cube FW_G4 V1.3.0
+
+
+Code Generation Settings : 
+STM32Cube MCU packages and embedded software packs : Copy only the necessary library files
+Generate peripheral initialization as a pair of '.c/.h' files per peripheral : Yes
+Backup previously generated files when re-generating : No
+Delete previously generated files when not re-generated : Yes
+Set all free pins as analog (to optimize the power consumption) : Yes
+
+
+Toolchains Settings : 
+Compiler Optimizations : 
+
+
+
+
+

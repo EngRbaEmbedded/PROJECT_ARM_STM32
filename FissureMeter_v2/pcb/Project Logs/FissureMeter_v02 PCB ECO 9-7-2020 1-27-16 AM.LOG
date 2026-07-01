@@ -1,0 +1,21 @@
+Added Component: Designator=BT(BAT_BK-18650-PC4)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "MPD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "BK-18650-PC4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/BK-18650-PC4/MPD/view-part/4480462/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetBT_1+ Pin=BT-1+
+Added Pin To Net: NetName=NetBT_1+ Pin=CONN2-1
+Added Pin To Net: NetName=NetBT_1+ Pin=U7-2
+Added Net: Name=NetBT_1+
+Added Pin To Net: NetName=NetBT_1- Pin=BT-1-
+Added Pin To Net: NetName=NetBT_1- Pin=BT-2+
+Added Net: Name=NetBT_1-
+Added Pin To Net: NetName=NetBT_2- Pin=BT-2-
+Added Pin To Net: NetName=NetBT_2- Pin=CONN2-2
+Added Pin To Net: NetName=NetBT_2- Pin=U7-1
+Added Net: Name=NetBT_2-
+Added Member To Class: ClassName=FissureMeter_v02 Member=Component BT BK-18650-PC4

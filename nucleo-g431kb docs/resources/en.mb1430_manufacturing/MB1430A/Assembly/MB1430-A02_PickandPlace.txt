@@ -1,0 +1,128 @@
+Altium Designer Pick and Place Locations
+C:\Subversion\MB1430-Nucleo32\Trunk\03-Manufacturing\MB1430A_PCB\Assembly\MB1430-A02_PickandPlace.txt
+
+========================================================================================================================
+File Design Information:
+
+Date:       27/09/18
+Time:       17:47
+Revision:   Not in VersionControl
+Variant:    G431KBT6
+Units used: mm
+
+Designator Comment   Layer       Footprint                                       Center-X(mm) Center-Y(mm) Rotation Description                                                                                 
+HW2        Comment   BottomLayer STICKER_BOARD-CPN_13X3                          -865.855     -823.860     90                                                                                                   
+SB15                 TopLayer    SOLDER-BRIDGE_R0603-0R                          15.200       5.925        90       Solder Bridge ON                                                                            
+R24        Resistor  BottomLayer R0402                                           2.475        2.800        270      Resistor,100K,0402,1%,1/16W                                                                 
+R25        Resistor  BottomLayer R0402                                           1.425        2.800        270      Resistor,47K,0402,1%,1/16W                                                                  
+Q1                   TopLayer    NPN_SOT23                                       2.000        2.775        360      NPN Bipolar Transistor                                                                      
+JP1                  BottomLayer CON_WP_707-2-02-2-20-00                         4.630        5.450        180      Header, 2x1, 1,27mm, Right Angled, Single Row, Height 3.05mm/1.27mm                         
+B1                   TopLayer    SWI_C&K_ITT_KSS221G                             9.347        2.032        360      Subminiature Side Actuated Tact Switch for SMT - KSS series - 2.0 Newtons - Gull wing, SPST 
+X2                   TopLayer    CRY_NX2016SA_4P                                 7.425        5.150        0        24MHz crystal oscillator - Cl:6pf -                                                         
+X1                   TopLayer    OSC_NDK_NZ2520SB_4P                             5.250        35.800       360      Oscillator 25.00Mhz, -+50PPM, 3.3V, Temp -55 to +125°C                                      
+U1                   TopLayer    ICC_LQFP32_7X7_P080__UFQFPN32-EPAD_5X5_P050__DI 9.271        14.969       360      STM32G431, LQFP32 package, with double footprint (LQFP32_5V & UFQFPN32_A0B8)                
+U9                   BottomLayer ICC_DFN6-EPAD_3X3_P095                          13.525       2.950        90       Low quiescent current and low noise voltage regulators                                      
+U8                   BottomLayer REG_SOT223-TAB                                  10.100       12.000       360      IC REG LDO 5V 0.8A SOT223                                                                   
+U2                   TopLayer    ESD_ST0201                                      10.925       6.650        360      ESD protection 6V1                                                                          
+U6                   BottomLayer REG_SOT23-5L                                    10.275       26.075       180      Ultra low drop-low noise BiCMOS voltage, regulators low ESR capacitors compatible           
+U5                   BottomLayer ICC_UFBGA201_176+25_10X10_P065                  9.271        38.000       360      STM32F723IEK  (STM32F7) BGA176                                                              
+U7                   BottomLayer MOS_SOT23-5L                                    6.575        20.025       180      500mA, Enhanced single channel power switches with active high enable pin                   
+U3                   BottomLayer ESD_QFN2_1P6X1_P125                             7.275        49.000       90       High power transient voltage suppressor, 7V breakdown                                       
+U4                   BottomLayer ESD_QFN-6L_1P7X1P5_P050                         9.350        45.850       180      Common mode filter with ESD protection for USB 2.0 interface                                
+SB12                 TopLayer    SOLDER-BRIDGE_R0603-0R                          13.075       8.100        180      Solder Bridge ON                                                                            
+SB1                  TopLayer    SOLDER-BRIDGE_R0603-0R                          15.200       27.300       90       Solder Bridge ON                                                                            
+SB5                  TopLayer    SOLDER-BRIDGE_R0603-0R                          13.800       21.475       90       Solder Bridge ON                                                                            
+SB4                  TopLayer    SOLDER-BRIDGE_R0603-0R                          5.000        21.475       90       Solder Bridge ON                                                                            
+SB16                 BottomLayer SOLDER-BRIDGE_R0603-0R                          14.525       12.325       90       Solder Bridge ON                                                                            
+SB7                  TopLayer    SOLDER-BRIDGE_R0603-0R                          3.300        12.825       90       Solder Bridge ON                                                                            
+R16        Resistor  TopLayer    R0402                                           13.450       5.525        0        Resistor,510R,0402,1%,1/16W                                                                 
+R5                   TopLayer    R0402                                           13.100       40.975       180      Resistor,100R,0402,1%,1/16W                                                                 
+R15                  TopLayer    R0603                                           3.525        10.200       90       Resistor,10K,0603,1%,1/10W                                                                  
+R12                  TopLayer    R0402                                           3.975        33.850       360      Resistor,10K,0402,1%,1/16W                                                                  
+R9                   TopLayer    R0402                                           10.250       34.650       90       Resistor,22R,0402,1%,1/16W                                                                  
+R21                  BottomLayer R0402                                           9.000        31.775       270      Resistor,22R,0402,1%,1/16W                                                                  
+R6                   TopLayer    R0402                                           4.925        40.150       270      Resistor,10K,0402,1%,1/16W                                                                  
+R8                   TopLayer    R0402                                           4.550        37.675       180      Resistor,100R,0402,1%,1/16W                                                                 
+R3                   TopLayer    R0402                                           4.600        41.925       360      Resistor,4K7,0402,1%,1/16W                                                                  
+R4                   TopLayer    R0402                                           5.975        41.600       90       Resistor,22R,0402,1%,1/16W                                                                  
+R2                   TopLayer    R0402                                           4.600        42.975       180      Resistor,4K7,0402,1%,1/16W                                                                  
+R10                  TopLayer    R0402                                           11.300       34.650       90       Resistor,22R,0402,1%,1/16W                                                                  
+R1                   TopLayer    R0402                                           6.150        44.225       90       Resistor,2K7,0402,1%,1/16W                                                                  
+R20                  BottomLayer R0402                                           6.150        44.225       270      Resistor,4K7,0402,1%,1/16W                                                                  
+R13                  TopLayer    R0402                                           6.225        20.875       90       Resistor,22R,0402,1%,1/16W                                                                  
+R14                  TopLayer    R0402                                           7.275        20.875       90       Resistor,22R,0402,1%,1/16W                                                                  
+R22                  BottomLayer R0402                                           5.100        22.500       360      Resistor,10K,0402,1%,1/16W                                                                  
+R17                  TopLayer    R0402                                           15.725       2.400        270      Resistor,620R,0402,1%,1/16W                                                                 
+R7                   TopLayer    R0402                                           14.950       38.600       90       Resistor,3K,0402,1%,1/16W                                                                   
+R11                  TopLayer    R0402                                           13.250       34.650       270      Resistor,100R,0402,1%,1/16W                                                                 
+R18                  BottomLayer R0603                                           3.150        45.050       270      Resistor,330R,0603,1%,1/10W                                                                 
+R19                  BottomLayer R0603                                           1.750        45.050       270      Resistor,330R,0603,1%,1/10W                                                                 
+R23                  BottomLayer R0603                                           4.075        19.250       270      Resistor,1K,0603,1%,1/10W                                                                   
+LD2                  TopLayer    LED_0603_GREEN                                  10.975       4.775        180      LED, Green, 0603                                                                            
+LD4        LED_green TopLayer    LED_0603_GREEN                                  14.326       2.362        270      LED, Green, 0603                                                                            
+LD3        LED_red   TopLayer    LED_0603_RED_H0P4                               4.369        2.362        270      LED, Red, 0603                                                                              
+LD1                  TopLayer    LED_BI-GR_HSMF-A201-A00J1                       1.905        46.863       180      LED Bicolor                                                                                 
+L1                   TopLayer    L0603                                           15.250       21.475       90       SMD Chip ferrite bead, 600R@100MHz +/-25%, 350mA, 500mohm DC, 0603, T=0.8mm                 
+D3                   BottomLayer DIO_SMA_1A_2K                                   10.025       4.775        90       LOW DROP POWER SCHOTTKY RECTIFIER 1A 30V VF=0.3V                                            
+D4                   BottomLayer DIO_SOD323                                      7.375        3.875        270      BAT60JFILM                                                                                  
+D2                   BottomLayer DIO_SOD323                                      10.150       19.025       360      BAT60JFILM                                                                                  
+D1                   BottomLayer DIO_SOD323                                      10.150       20.925       360      BAT60JFILM                                                                                  
+CN3                  BottomLayer CON_LYCN_313115S161145                          16.891       23.622       270      Pin header, 15x1, 2,54mm, VR, TH, Height 6mm/6mm                                            
+CN4                  BottomLayer CON_LYCN_313115S161145                          1.651        23.622       270      Pin header, 15x1, 2,54mm, VR, TH, Height 6mm/6mm                                            
+CN1                  TopLayer    CON_USBMICROB_MOLEX_105017-0001_H2P90           9.271        47.492       180      USB-MICRO-B, 0.65mm, RA, SMT, Bottom Mount,                                                 
+C21                  TopLayer    C0402                                           9.175        5.225        90       Capacitor, MLCC, 6.8pF, 50V, NPO, +-0.25pF, 0402, T=0.5mm                                   
+C22                  TopLayer    C0402                                           4.475        4.175        360      Capacitor, MLCC, 6.8pF, 50V, NPO, +-0.25pF, 0402, T=0.5mm                                   
+C16                  TopLayer    C0402                                           12.250       20.475       360      Capacitor, MLCC, 100nF, 16V, X7R, 10%, 0402, T=0,5mm                                        
+C19                  TopLayer    C0402                                           5.075        9.475        360      Capacitor, MLCC, 100nF, 16V, X7R, 10%, 0402, T=0,5mm                                        
+C18                  TopLayer    C0603                                           15.000       16.875       90       Capacitor, MLCC, 1uF, 16V, X5R, 10%, 0603, T=0,8mm                                          
+C17                  TopLayer    C0402                                           15.175       19.600       180      Capacitor, MLCC, 100nF, 16V, X7R, 10%, 0402, T=0,5mm                                        
+C15                  TopLayer    C0603                                           12.425       22.100       270      Capacitor, MLCC, 4.7uF, 16V, X5R, 10%, 0603, T=0.8mm                                        
+C41                  BottomLayer C0805                                           13.200       17.100       180      Capacitor, MLCC, 10uF, 25V, X5R, 10%, 0805, T=0,85mm                                        
+C44                  BottomLayer C0402                                           14.875       5.600        270      Capacitor, MLCC, 100nF, 16V, X7R, 10%, 0402, T=0,5mm                                        
+C45                  BottomLayer C0603                                           12.900       5.425        360      Capacitor, MLCC, 1uF, 16V, X5R, 10%, 0603, T=0,8mm                                          
+C42                  BottomLayer C0805                                           9.225        17.100       360      Capacitor, MLCC, 10uF, 25V, X5R, 10%, 0805, T=0,85mm                                        
+C46                  BottomLayer C0603                                           16.292       2.708        270      Capacitor, MLCC, 1uF, 16V, X5R, 10%, 0603, T=0,8mm                                          
+C47                  BottomLayer C0402                                           10.875       1.400        360      Capacitor, MLCC, 100nF, 16V, X7R, 10%, 0402, T=0,5mm                                        
+C20                  TopLayer    C0402                                           10.925       7.525        180      Capacitor, MLCC, 100nF, 16V, X7R, 10%, 0402, T=0,5mm                                        
+C36                  BottomLayer C0402                                           11.550       28.875       270      Capacitor, MLCC, 100nF, 16V, X7R, 10%, 0402, T=0,5mm                                        
+C13                  TopLayer    C0402                                           3.250        35.250       90       Capacitor, MLCC, 100nF, 16V, X7R, 10%, 0402, T=0,5mm                                        
+C35                  BottomLayer C0603                                           10.450       29.200       270      Capacitor, MLCC, 1uF, 16V, X5R, 10%, 0603, T=0,8mm                                          
+C37                  BottomLayer C0402                                           9.325        28.875       270      Capacitor, MLCC, 10nF, 16V, X7R, 10%, 0402, T=0.5mm                                         
+C10                  TopLayer    C0603                                           10.525       38.125       270      Capacitor, MLCC, 1uF, 16V, X5R, 10%, 0603, T=0,8mm                                          
+C9                   TopLayer    C0603                                           9.175        38.125       270      Capacitor, MLCC, 4.7uF, 16V, X5R, 10%, 0603, T=0.8mm                                        
+C5                   TopLayer    C0402                                           13.100       40.000       180      Capacitor, MLCC, 100nF, 16V, X7R, 10%, 0402, T=0,5mm                                        
+C4                   TopLayer    C0402                                           7.650        40.900       180      Capacitor, MLCC, 100nF, 16V, X7R, 10%, 0402, T=0,5mm                                        
+C26                  BottomLayer C0402                                           3.025        43.475       360      Capacitor, MLCC, 100nF, 16V, X7R, 10%, 0402, T=0,5mm                                        
+C25                  BottomLayer C0402                                           5.175        44.225       270      Capacitor, MLCC, 100nF, 16V, X7R, 10%, 0402, T=0,5mm                                        
+C32                  BottomLayer C0402                                           7.525        31.775       90       Capacitor, MLCC, 100nF, 16V, X7R, 10%, 0402, T=0,5mm                                        
+C8                   TopLayer    C0402                                           8.050        38.450       270      Capacitor, MLCC, 100nF, 16V, X7R, 10%, 0402, T=0,5mm                                        
+C31                  BottomLayer C0402                                           9.975        31.775       90       Capacitor, MLCC, 100nF, 16V, X7R, 10%, 0402, T=0,5mm                                        
+C38                  BottomLayer C0402                                           10.775       23.675       360      Capacitor, MLCC, 100nF, 16V, X7R, 10%, 0402, T=0,5mm                                        
+C40                  BottomLayer C0603                                           10.525       22.550       360      Capacitor, MLCC, 1uF, 16V, X5R, 10%, 0603, T=0,8mm                                          
+C2                   TopLayer    C0402                                           9.475        41.250       270      Capacitor, MLCC, 100nF, 16V, X7R, 10%, 0402, T=0,5mm                                        
+C28                  BottomLayer C0402                                           15.000       36.900       90       Capacitor, MLCC, 100nF, 16V, X7R, 10%, 0402, T=0,5mm                                        
+C3                   TopLayer    C0402                                           10.375       41.250       270      Capacitor, MLCC, 100nF, 16V, X7R, 10%, 0402, T=0,5mm                                        
+C29                  BottomLayer C0402                                           12.775       31.775       90       Capacitor, MLCC, 100nF, 16V, X7R, 10%, 0402, T=0,5mm                                        
+C24                  BottomLayer C0402                                           7.575        44.225       270      Capacitor, MLCC, 100nF, 16V, X7R, 10%, 0402, T=0,5mm                                        
+C27                  BottomLayer C0402                                           15.000       38.600       270      Capacitor, MLCC, 100nF, 16V, X7R, 10%, 0402, T=0,5mm                                        
+C1                   TopLayer    C0603                                           12.775       42.175       180      Capacitor, MLCC, 2.2uF, 10V, X5R, 10%, 0603, T=0,8mm                                        
+C39                  BottomLayer C0603                                           8.175        22.650       180      Capacitor, MLCC, 1uF, 16V, X5R, 10%, 0603, T=0,8mm                                          
+C12                  TopLayer    C0603                                           12.525       36.675       90       Capacitor, MLCC, 2.2uF, 10V, X5R, 10%, 0603, T=0,8mm                                        
+C6                   TopLayer    C0402                                           12.675       38.700       90       Capacitor, MLCC, 100nF, 16V, X7R, 10%, 0402, T=0,5mm                                        
+C30                  BottomLayer C0402                                           11.375       31.775       90       Capacitor, MLCC, 100nF, 16V, X7R, 10%, 0402, T=0,5mm                                        
+C34                  BottomLayer C0402                                           4.725        31.775       90       Capacitor, MLCC, 100nF, 16V, X7R, 10%, 0402, T=0,5mm                                        
+C33                  BottomLayer C0402                                           6.125        31.775       90       Capacitor, MLCC, 100nF, 16V, X7R, 10%, 0402, T=0,5mm                                        
+C43                  BottomLayer C0603                                           6.600        17.325       360      Capacitor, MLCC, 1uF, 16V, X5R, 10%, 0603, T=0,8mm                                          
+C7                   TopLayer    C0603                                           13.800       38.275       90       Capacitor, MLCC, 2.2uF, 10V, X5R, 10%, 0603, T=0,8mm                                        
+C14                  TopLayer    C0402                                           12.275       34.650       270      Capacitor, MLCC, 20pF, 50V, NPO, 5%, 0402, T=0,5mm                                          
+C23                  BottomLayer C0402                                           8.475        49.200       270      Capacitor, MLCC, 100pF, 50V, NPO, 5%, 0402, T=0,5mm                                         
+C11                  TopLayer    C0402                                           5.250        38.650       180      Capacitor, MLCC, 100nF, 16V, X7R, 10%, 0402, T=0,5mm                                        
+CART1      Comment   TopLayer    Sheetbox_4L2S                                   8.599        -16.850      0                                                                                                    
+SB3                  TopLayer    SOLDER-BRIDGE_R0603-0R                          8.125        24.825       180      Solder Bridge ON                                                                            
+SB2                  TopLayer    SOLDER-BRIDGE_R0603-0R                          8.125        26.175       180      Solder Bridge ON                                                                            
+MP3        Comment   TopLayer    MIRE_PLACE_SMD_0P8MM                            16.725       3.875        0                                                                                                    
+MP1        Comment   TopLayer    MIRE_PLACE_SMD_0P8MM                            2.125        43.425       0                                                                                                    
+MP2        Comment   TopLayer    MIRE_PLACE_SMD_0P8MM                            8.825        34.550       0                                                                                                    
+MP6        Comment   BottomLayer MIRE_PLACE_SMD_0P8MM                            13.050       7.350        180                                                                                                  
+MP4        Comment   BottomLayer MIRE_PLACE_SMD_0P8MM                            14.825       48.675       180                                                                                                  
+MP5        Comment   BottomLayer MIRE_PLACE_SMD_0P8MM                            1.850        48.475       180                                                                                                  

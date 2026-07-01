@@ -1,0 +1,158 @@
+/*
+**   Date   : Sat Oct 10 01:33:55 2020
+**
+**   Nets   : Echo_NetCONN6_3
+*/
+
+LIBRARY {
+	MODEL {
+		MODEL_4 : MOD_STRUC = 0;
+		PAR_FILE = #___HC_040_S0_out.mac;
+
+	}
+}
+NETLIST {
+	AREA CON_ZONE_1{
+		LINE = 0;
+		DIM  = 1;
+		LEN  = 10 CM;
+		LMAT ( 660 ) NH/M;
+		CMAT ( 54.5455 ) PF/M;
+	}
+	AREA ZONE_1 {
+		/* Layer: 2, Width: 0.49784 mm */
+		LINE = 0;
+		DIM  = 1;
+		LEN  = 0.13843 CM;
+		LMAT ( 1144.48 ) NH/M;
+		CMAT ( 20.4606 ) PF/M;
+	}
+	AREA ZONE_2 {
+		/* Layer: 2, Width: 0.49784 mm */
+		LINE = 0;
+		DIM  = 1;
+		LEN  = 0.90297 CM;
+		LMAT ( 1144.48 ) NH/M;
+		CMAT ( 20.4606 ) PF/M;
+	}
+	AREA ZONE_3 {
+		/* Layer: 2, Width: 0.49784 mm */
+		LINE = 0;
+		DIM  = 1;
+		LEN  = 0.34544 CM;
+		LMAT ( 1144.48 ) NH/M;
+		CMAT ( 20.4606 ) PF/M;
+	}
+	AREA ZONE_4 {
+		/* Layer: 2, Width: 0.49784 mm */
+		LINE = 0;
+		DIM  = 1;
+		LEN  = 1.10642 CM;
+		LMAT ( 1144.48 ) NH/M;
+		CMAT ( 20.4606 ) PF/M;
+	}
+	AREA ZONE_5 {
+		/* Layer: 1, Width: 0.49784 mm */
+		LINE = 0;
+		DIM  = 1;
+		LEN  = 2.20523 CM;
+		LMAT ( 1128.77 ) NH/M;
+		CMAT ( 20.566 ) PF/M;
+	}
+	AREA ZONE_6 {
+		/* Layer: 2, Width: 0.49784 mm */
+		LINE = 0;
+		DIM  = 1;
+		LEN  = 0.702056 CM;
+		LMAT ( 1144.48 ) NH/M;
+		CMAT ( 20.4606 ) PF/M;
+	}
+	AREA ZONE_7 {
+		/* Layer: 2, Width: 0.49784 mm */
+		LINE = 0;
+		DIM  = 1;
+		LEN  = 0.385318 CM;
+		LMAT ( 1144.48 ) NH/M;
+		CMAT ( 20.4606 ) PF/M;
+	}
+	STIM stimulus_0 {
+		START_LEV = 0;
+		IMP_NR    = 1;
+		IMP_PAIR    ( 1e-08, 6e-08; ) SEC;
+	}
+	TERM R2_R9_1_2 {
+		/*
+		** Type:        Res
+		** ID:          R9
+		** Name:        res1
+		** Vendor:      UK
+		** Designator:  R9
+		*/
+		NODE_NR = 2;
+		RES res_1 (
+			ANODE = 1;
+			BNODE = 2;
+			VALUE = 1000 OHM;
+		)
+		RES res_1_res_2 (
+			ANODE = 2;
+			BNODE = 0;
+			VALUE = 10.0 MEGOHM;
+		)
+	}
+	TERM R2_R8_1_2 {
+		/*
+		** Type:        Res
+		** ID:          R8
+		** Name:        res1
+		** Vendor:      UK
+		** Designator:  R8
+		*/
+		NODE_NR = 2;
+		RES res_2 (
+			ANODE = 1;
+			BNODE = 2;
+			VALUE = 1000 OHM;
+		)
+	}
+	TERM J4_3 {
+		NODE_NR = 1;
+		CAP cap_con_J4_3_1 (
+			ANODE = 1;
+			BNODE = 0;
+			VALUE = 1e-12;
+		)
+	}
+	TERM J4_3_C_2 {
+		NODE_NR = 1;
+		CAP cap_con_J4_3_2 (
+			ANODE = 1;
+			BNODE = 0;
+			VALUE = 1e-12;
+		)
+	}
+	TERM TERM_J4_3 {
+		NODE_NR = 1;
+		RES res_con_1 (
+			ANODE = 1;
+			BNODE = 0;
+			VALUE = 10.0 MEGOHM;
+		)
+	}
+	TERM U1_6 {
+		/*
+		** Type:        IC
+		** ID:          U1
+		** Name:        MCU_LQFP32
+		** Vendor:      UK
+		** Designator:  U1
+		** Pin no:      6
+		** Macromodell: HC_040_S0_out.mac
+		*/
+		NODE_NR = 1;
+		MODEL_4 m1(
+			INOUT = OUT;
+			NODE  = 1;
+			STIMULI = stimulus_0;
+		)
+	}

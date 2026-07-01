@@ -1,0 +1,295 @@
+Removed Pin From Net: NetName=T_NRST Pin=B1-1
+Removed Pin From Net: NetName=GND Pin=C20-1
+Removed Pin From Net: NetName=T_NRST Pin=C20-2
+Removed Pin From Net: NetName=GND Pin=C21-1
+Removed Pin From Net: NetName=GND Pin=C22-1
+Removed Pin From Net: NetName=T_NRST Pin=CONN3-8
+Removed Pin From Net: NetName=VDD Pin=JP12-1
+Removed Pin From Net: NetName=AVDD Pin=JP12-2
+Removed Pin From Net: NetName=VDD Pin=L1-2
+Removed Pin From Net: NetName=GND Pin=R15-1
+Removed Pin From Net: NetName=PA7 Pin=R27-2
+Removed Pin From Net: NetName=PA7 Pin=R28-1
+Removed Pin From Net: NetName=T_NRST Pin=U2-1
+Removed Pin From Net: NetName=GND Pin=U2-2
+Removed Member From Class: ClassName=FissureMeter_v02 Member=C20
+Removed Member From Class: ClassName=FissureMeter_v02 Member=C21
+Removed Member From Class: ClassName=FissureMeter_v02 Member=C22
+Removed Member From Class: ClassName=FissureMeter_v02 Member=JP14
+Removed Member From Class: ClassName=FissureMeter_v02 Member=R15
+Removed Member From Class: ClassName=FissureMeter_v02 Member=U2
+Change Component Footprint: Designator=X1 Old Footprint=Crystal 32.768 smd New Footprint=XTAL_2SM_3R2X1R5
+Change Component Footprint: Designator=L1 Old Footprint=Jump New Footprint=0603L
+Change Component Comment : Designator=L1 Old Comment= New Comment=BEAD
+Change Component Comment : Designator=B1 Old Comment= New Comment=KSS221G
+Change component parameters: Designator = "JP6"; Footprint = "Jump"; UniqueID = "\AUJYNZBQ"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Connectors/WPPRO_connector_707-series"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1441"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-01428"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "W & P Products"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "707-2-02-2-20-00"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Connector"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Checked"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "JP9"; Footprint = "Jump"; UniqueID = "\AJHSOCJK"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Connectors/WPPRO_connector_707-series"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1441"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-01428"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "W & P Products"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "707-2-02-2-20-00"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Connector"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Checked"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "JP11"; Footprint = "Jump"; UniqueID = "\JUABBTXR"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Connectors/WPPRO_connector_707-series"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1441"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-01428"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "W & P Products"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "707-2-02-2-20-00"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Connector"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Checked"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "JP12"; Footprint = "Jump"; UniqueID = "\QPWWVAMT"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Connectors/WPPRO_connector_707-series"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1441"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-01428"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "W & P Products"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "707-2-02-2-20-00"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Connector"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Checked"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "JP13"; Footprint = "Jump"; UniqueID = "\KSSAEKWA"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Connectors/WPPRO_connector_707-series"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1441"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-01428"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "W & P Products"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "707-2-02-2-20-00"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part_Type"; Value = "Connector"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Status"; Value = "Checked"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "L1"; Footprint = "0603L"; UniqueID = "\PRYMAYCQ"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "100uH"; VariantName = "[No Variations]"
+Change component parameters: Designator = "B1"; Footprint = "MiniPushButton"; UniqueID = "\VYEEVATV"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageReference"; Value = "SPST-2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Published"; Value = "24-Mar-1999"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=C5(0603C)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100pF"; VariantName = "[No Variations]"
+Added Component: Designator=C6(0603C)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C7(0603C)
+Add component. Clean all parameters for all variants
+Added Component: Designator=JP7(Jump)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Connectors/WPPRO_connector_707-series"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1441"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-01428"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "W & P Products"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "707-2-02-2-20-00"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part_Type"; Value = "Connector"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Status"; Value = "Checked"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "5V Stlink jump"; VariantName = "[No Variations]"
+Added Component: Designator=JP8(Jump)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Connectors/WPPRO_connector_707-series"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1441"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-01428"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "W & P Products"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "707-2-02-2-20-00"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part_Type"; Value = "Connector"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Status"; Value = "Checked"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=JP10(Jump)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/Connectors/WPPRO_connector_707-series"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1441"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-01428"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "W & P Products"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "707-2-02-2-20-00"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part_Type"; Value = "Connector"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Provided_By"; Value = "SUBCO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Status"; Value = "Checked"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R5(0603R)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Added Component: Designator=U1(LFQ32)
+Add component. Clean all parameters for all variants
+Added Component: Designator=U5(Vreg)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://tunmcdsvn.tun.st.com/Component_Datasheet_Library/Trunk/IC/STM_LDO_LD39050PU"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Initial_Board_Reference"; Value = "MB1319"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Internal_Part_Number"; Value = "MCD-00215"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "STMICROELECTRONICS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "LD39050PU33R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "DFN6 3x3mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part_Type"; Value = "IC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Provided_By"; Value = "SUBCO with ST control"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Status"; Value = "Released"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "LD39050PU33R"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=3V3 Pin=C3-2
+Added Pin To Net: NetName=3V3 Pin=C4-2
+Added Pin To Net: NetName=GND Pin=C5-1
+Added Pin To Net: NetName=GND Pin=C6-2
+Added Pin To Net: NetName=GND Pin=C7-2
+Added Pin To Net: NetName=VDD Pin=JP6-2
+Added Pin To Net: NetName=GND Pin=JP7-1
+Added Pin To Net: NetName=AGND Pin=JP7-2
+Added Pin To Net: NetName=NetJP8_2 Pin=JP8-2
+Added Pin To Net: NetName=NetJP8_2 Pin=JP9-2
+Added Pin To Net: NetName=GND Pin=JP12-1
+Added Pin To Net: NetName=GND Pin=JP13-1
+Added Pin To Net: NetName=GND Pin=R5-2
+Added Pin To Net: NetName=PA7 Pin=R24-2
+Added Pin To Net: NetName=PA7 Pin=R25-1
+Added Pin To Net: NetName=VDD Pin=U1-1
+Added Pin To Net: NetName=VDD Pin=U1-1
+Added Pin To Net: NetName=NetJP8_2 Pin=U1-2
+Added Pin To Net: NetName=NetJP8_2 Pin=U1-2
+Added Pin To Net: NetName=AVDD Pin=U1-5
+Added Pin To Net: NetName=AVDD Pin=U1-5
+Added Pin To Net: NetName=PA4 Pin=U1-10
+Added Pin To Net: NetName=PA4 Pin=U1-10
+Added Pin To Net: NetName=PA5 Pin=U1-11
+Added Pin To Net: NetName=PA5 Pin=U1-11
+Added Pin To Net: NetName=PA7 Pin=U1-13
+Added Pin To Net: NetName=PA7 Pin=U1-13
+Added Pin To Net: NetName=Bot1 Pin=U1-14
+Added Pin To Net: NetName=Bot1 Pin=U1-14
+Added Pin To Net: NetName=VDD Pin=U1-17
+Added Pin To Net: NetName=VDD Pin=U1-17
+Added Pin To Net: NetName=SCL Pin=U1-19
+Added Pin To Net: NetName=SCL Pin=U1-19
+Added Pin To Net: NetName=SDA Pin=U1-20
+Added Pin To Net: NetName=SDA Pin=U1-20
+Added Pin To Net: NetName=PA9 TX Pin=U1-29
+Added Pin To Net: NetName=PA9 TX Pin=U1-29
+Added Pin To Net: NetName=PA10 RX Pin=U1-30
+Added Pin To Net: NetName=PA10 RX Pin=U1-30
+Added Pin To Net: NetName=NetC1_2 Pin=U5-1
+Added Pin To Net: NetName=GND Pin=U5-2
+Added Pin To Net: NetName=3V3 Pin=U5-4
+Added Pin To Net: NetName=NetC1_2 Pin=U5-6
+Added Pin To Net: NetName=GND Pin=U5-EP
+Change Net Name : Old Net Name=PA9 TX New Net Name=PB6 TX
+Change Net Name : Old Net Name=PA10 RX New Net Name=PB7 RX
+Added Pin To Net: NetName=5V stlink Pin=CONN3-8
+Added Pin To Net: NetName=5V stlink Pin=D2-1
+Added Net: Name=5V stlink
+Added Pin To Net: NetName=BOOT0 Pin=JP10-1
+Added Pin To Net: NetName=BOOT0 Pin=R5-1
+Added Net: Name=BOOT0
+Added Pin To Net: NetName=MCO Pin=CONN3-2
+Added Pin To Net: NetName=MCO Pin=JP8-1
+Added Net: Name=MCO
+Added Pin To Net: NetName=NetC6_1 Pin=C6-1
+Added Pin To Net: NetName=NetC6_1 Pin=JP9-1
+Added Pin To Net: NetName=NetC6_1 Pin=X1-1
+Added Net: Name=NetC6_1
+Added Pin To Net: NetName=NetC7_1 Pin=C7-1
+Added Pin To Net: NetName=NetC7_1 Pin=JP11-2
+Added Pin To Net: NetName=NetC7_1 Pin=X1-2
+Added Net: Name=NetC7_1
+Added Pin To Net: NetName=NetJP6_1 Pin=JP6-1
+Added Pin To Net: NetName=NetJP6_1 Pin=L1-2
+Added Net: Name=NetJP6_1
+Added Pin To Net: NetName=NetJP10_2 Pin=JP10-2
+Added Pin To Net: NetName=NetJP10_2 Pin=U1-31
+Added Pin To Net: NetName=NetJP10_2 Pin=U1-31
+Added Net: Name=NetJP10_2
+Added Pin To Net: NetName=NetJP11_1 Pin=JP11-1
+Added Pin To Net: NetName=NetJP11_1 Pin=U1-3
+Added Pin To Net: NetName=NetJP11_1 Pin=U1-3
+Added Net: Name=NetJP11_1
+Added Pin To Net: NetName=NetJP12_2 Pin=JP12-2
+Added Pin To Net: NetName=NetJP12_2 Pin=U1-16
+Added Pin To Net: NetName=NetJP12_2 Pin=U1-16
+Added Net: Name=NetJP12_2
+Added Pin To Net: NetName=NetJP13_2 Pin=JP13-2
+Added Pin To Net: NetName=NetJP13_2 Pin=U1-32
+Added Pin To Net: NetName=NetJP13_2 Pin=U1-32
+Added Net: Name=NetJP13_2
+Added Pin To Net: NetName=NRST Pin=B1-1
+Added Pin To Net: NetName=NRST Pin=C5-2
+Added Pin To Net: NetName=NRST Pin=CONN3-4
+Added Pin To Net: NetName=NRST Pin=U1-4
+Added Pin To Net: NetName=NRST Pin=U1-4
+Added Net: Name=NRST
+Added Pin To Net: NetName=PA1 Pin=R19-2
+Added Pin To Net: NetName=PA1 Pin=R20-1
+Added Pin To Net: NetName=PA1 Pin=U1-7
+Added Pin To Net: NetName=PA1 Pin=U1-7
+Added Net: Name=PA1
+Added Pin To Net: NetName=PA8 Pin=R27-2
+Added Pin To Net: NetName=PA8 Pin=R28-1
+Added Pin To Net: NetName=PA8 Pin=U1-18
+Added Pin To Net: NetName=PA8 Pin=U1-18
+Added Net: Name=PA8
+Added Pin To Net: NetName=SWCLK Pin=CONN3-5
+Added Pin To Net: NetName=SWCLK Pin=U1-24
+Added Pin To Net: NetName=SWCLK Pin=U1-24
+Added Net: Name=SWCLK
+Added Pin To Net: NetName=SWDIO Pin=CONN3-7
+Added Pin To Net: NetName=SWDIO Pin=U1-23
+Added Pin To Net: NetName=SWDIO Pin=U1-23
+Added Net: Name=SWDIO
+Added Pin To Net: NetName=VCP_RX Pin=CONN3-3
+Added Pin To Net: NetName=VCP_RX Pin=U1-25
+Added Pin To Net: NetName=VCP_RX Pin=U1-25
+Added Net: Name=VCP_RX
+Added Pin To Net: NetName=VCP_TX Pin=CONN3-1
+Added Pin To Net: NetName=VCP_TX Pin=U1-8
+Added Pin To Net: NetName=VCP_TX Pin=U1-8
+Added Net: Name=VCP_TX
+Added Member To Class: ClassName=FissureMeter_v02 Member=Component C5 100nF
+Added Member To Class: ClassName=FissureMeter_v02 Member=Component C6 4.3pF
+Added Member To Class: ClassName=FissureMeter_v02 Member=Component C7 4.3pF
+Added Member To Class: ClassName=FissureMeter_v02 Member=Component JP7 
+Added Member To Class: ClassName=FissureMeter_v02 Member=Component JP8 
+Added Member To Class: ClassName=FissureMeter_v02 Member=Component JP10 
+Added Member To Class: ClassName=FissureMeter_v02 Member=Component R5 10K
+Added Member To Class: ClassName=FissureMeter_v02 Member=Component U1 MCU_LQFP32/QFN32
+Added Member To Class: ClassName=FissureMeter_v02 Member=Component U5 

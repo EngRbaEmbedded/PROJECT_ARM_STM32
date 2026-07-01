@@ -1,0 +1,12 @@
+Added Component: Designator=Drv1(SOT-223_irfl)
+Add component. Clean all parameters for all variants
+Added Component: Designator=Drv2(SOT-223_irfl)
+Add component. Clean all parameters for all variants
+Added Pin To Net: NetName=NetCONN9_3 Pin=Drv1-D
+Added Pin To Net: NetName=NetCONN9_3 Pin=Drv1-D
+Added Pin To Net: NetName=NetDrv1_G Pin=Drv1-G
+Added Pin To Net: NetName=GND Pin=Drv1-S
+Added Pin To Net: NetName=NetCONN10_3 Pin=Drv2-D
+Added Pin To Net: NetName=NetCONN10_3 Pin=Drv2-D
+Added Pin To Net: NetName=NetDrv2_G Pin=Drv2-G
+Added Pin To Net: NetName=GND Pin=Drv2-S

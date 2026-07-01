@@ -1,0 +1,20 @@
+Removed Pin From Net: NetName=GND Pin=U6-1
+Removed Pin From Net: NetName=5V_VIN Pin=U6-2
+Removed Pin From Net: NetName=PB7 Pin=U6-3
+Removed Pin From Net: NetName=PA15 Pin=U6-4
+Removed Member From Class: ClassName=FissureMeter_v02 Member=U3
+Removed Member From Class: ClassName=FissureMeter_v02 Member=U4
+Removed Member From Class: ClassName=FissureMeter_v02 Member=U6
+Added Component: Designator=U?(PCBComponent_1)
+Add component. Clean all parameters for all variants
+Added Component: Designator=U?(PCBComponent_1)
+Add component. Clean all parameters for all variants
+Added Component: Designator=U?(PCBComponent_1)
+Add component. Clean all parameters for all variants
+Added Pin To Net: NetName=GND Pin=U?-1
+Added Pin To Net: NetName=5V_VIN Pin=U?-2
+Added Pin To Net: NetName=PB7 Pin=U?-3
+Added Pin To Net: NetName=PA15 Pin=U?-4
+Added Member To Class: ClassName=FissureMeter_v02 Member=Component U? I2C 128/64
+Added Member To Class: ClassName=FissureMeter_v02 Member=Component U? ESP01 / ESP8266
+Added Member To Class: ClassName=FissureMeter_v02 Member=Component U? 4.1V

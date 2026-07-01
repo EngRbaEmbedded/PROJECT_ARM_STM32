@@ -1,0 +1,10 @@
+Removed Pin From Net: NetName=NetC6_1 Pin=JP9-1
+Removed Pin From Net: NetName=NetC7_1 Pin=JP11-2
+Removed Member From Class: ClassName=FissureMeter_v02 Member=JP9
+Removed Member From Class: ClassName=FissureMeter_v02 Member=JP11
+Added Pin To Net: NetName=NetC6_1 Pin=JP8-2
+Added Pin To Net: NetName=NetC6_1 Pin=U1-2
+Added Pin To Net: NetName=NetC6_1 Pin=U1-2
+Added Pin To Net: NetName=NetC7_1 Pin=U1-3
+Added Pin To Net: NetName=NetC7_1 Pin=U1-3
+Change Room Scope: Old Scope=All New Scope=InComponentClass('FissureMeter_v02')
